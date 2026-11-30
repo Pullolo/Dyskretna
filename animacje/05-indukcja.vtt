@@ -33,146 +33,130 @@ Zasada indukcji mówi: jeśli twierdzenie jest prawdziwe dla en zero, i dla każ
 Uwaga: w kroku zakładamy prawdziwość tylko dla jednego, dowolnie wybranego en, a nie od razu dla wszystkich. Wszystkie to dopiero wniosek.
 
 9
-00:01:10.664 --> 00:01:22.568
-Każdy dowód indukcyjny piszemy według tego samego szablonu, w pięciu punktach. Punkt pierwszy: baza. Sprawdzamy wzór dla en zero, osobno lewą i osobno prawą stronę.
+00:01:10.664 --> 00:01:18.152
+Każdy dowód indukcyjny ma pięć punktów. Pierwszy: baza, czyli sprawdzenie wzoru dla en zero.
 
 10
-00:01:23.018 --> 00:01:32.954
-Punkt drugi: założenie indukcyjne. Piszemy: załóżmy, że dla pewnego en wzór zachodzi. Oznaczamy je literą zet.
+00:01:18.602 --> 00:01:23.498
+Drugi: założenie indukcyjne, że wzór działa dla pewnego en.
 
 11
-00:01:33.404 --> 00:01:42.044
-Punkt trzeci: teza indukcyjna. To ten sam wzór, w którym każde en zamieniamy na en plus jeden, w nawiasie.
+00:01:23.948 --> 00:01:29.300
+Trzeci: teza, czyli ten sam wzór z en zamienionym na en plus jeden.
 
 12
-00:01:42.494 --> 00:01:53.654
-Punkt czwarty, najważniejszy: dowód kroku. Bierzemy lewą stronę tezy, wyodrębniamy część znaną z założenia, podstawiamy ją i przekształcamy aż do prawej strony tezy.
+00:01:29.750 --> 00:01:36.038
+Czwarty: dowód kroku, od lewej strony tezy, przez założenie, do prawej strony.
 
 13
-00:01:54.104 --> 00:02:02.432
-Punkt piąty: wniosek. Na mocy zasady indukcji matematycznej wzór jest prawdziwy dla każdego en od en zero w górę.
+00:01:36.488 --> 00:01:39.800
+Piąty: wniosek z zasady indukcji.
 
 14
-00:02:02.882 --> 00:02:09.530
-W kroku piszemy jeden łańcuch równości: od lewej strony do prawej. Nigdy nie zakładamy tezy.
+00:01:40.650 --> 00:01:57.882
+Duża litera pi oznacza iloczyn. Iloczyn dwa i, dla i od jeden do en, to dwa razy cztery razy sześć, i tak dalej, aż do dwa en. Na przykład dla en równego cztery wychodzi trzysta osiemdziesiąt cztery, tyle samo, co dwa do potęgi czwartej razy cztery silnia.
 
 15
-00:02:10.380 --> 00:02:20.124
-Duża litera pi oznacza iloczyn. Iloczyn dla i od jeden do en z dwa i, to dwa razy cztery razy sześć, i tak dalej, aż do dwa en.
+00:01:58.332 --> 00:02:13.884
+Najważniejszy trik: iloczyn do en plus jeden, to iloczyn do en, razy ostatni czynnik. Ostatni czynnik dostajemy, wstawiając en plus jeden w miejsce i. Z sumą, oznaczaną dużą sigmą, jest tak samo, tylko dodajemy.
 
 16
-00:02:20.574 --> 00:02:33.894
-Na przykład dla en równego cztery: dwa razy cztery razy sześć razy osiem, to trzysta osiemdziesiąt cztery. I rzeczywiście, dwa do czwartej razy cztery silnia, to szesnaście razy dwadzieścia cztery, też trzysta osiemdziesiąt cztery.
-
-17
-00:02:34.344 --> 00:02:44.976
-Najważniejszy trik: iloczyn do en plus jeden, to iloczyn do en, razy ostatni czynnik. Ostatni czynnik dostajemy, wstawiając en plus jeden w miejsce i.
-
-18
-00:02:45.426 --> 00:02:51.162
-Z sumą, oznaczaną dużą sigmą, jest tak samo, tylko dodajemy zamiast mnożyć.
-
-19
-00:02:51.612 --> 00:03:00.996
+00:02:14.334 --> 00:02:23.718
 Uwaga na nawiasy: ostatni czynnik to dwa razy, w nawiasie, en plus jeden, czyli dwa en plus dwa. A nie dwa en plus jeden.
 
-20
-00:03:01.846 --> 00:03:12.214
-Teraz pełne zadanie z kolokwium za cztery punkty. Udowodnij indukcyjnie, że iloczyn dla i od jeden do en z dwa i równa się dwa do potęgi en razy en silnia.
+17
+00:02:24.568 --> 00:02:35.920
+Teraz pełne zadanie z kolokwium za cztery punkty. Udowodnij indukcyjnie, że iloczyn dwa i, dla i od jeden do en, równa się dwa do potęgi en, razy en silnia.
 
-21
-00:03:12.664 --> 00:03:23.296
+18
+00:02:36.370 --> 00:02:47.002
 Punkt pierwszy, baza indukcji. Sprawdzamy dla en równego jeden. Lewa strona to iloczyn tylko jednego czynnika: dwa razy jeden, czyli dwa.
 
-22
-00:03:23.746 --> 00:03:29.074
-Prawa strona: dwa do pierwszej razy jeden silnia, czyli dwa razy jeden, też dwa.
+19
+00:02:47.452 --> 00:02:53.596
+Prawa strona: dwa do potęgi pierwszej, razy jeden silnia, czyli dwa razy jeden, też dwa.
 
-23
-00:03:29.524 --> 00:03:36.292
+20
+00:02:54.046 --> 00:03:00.814
 Lewa strona równa się prawej, więc wzór jest prawdziwy dla en równego jeden. Baza gotowa.
 
-24
-00:03:37.142 --> 00:03:48.566
+21
+00:03:01.664 --> 00:03:13.088
 Punkt drugi, założenie indukcyjne. Zakładamy, że dla pewnego en, większego lub równego jeden, wzór jest prawdziwy. To jest nasze założenie zet.
 
-25
-00:03:49.016 --> 00:03:58.520
-Punkt trzeci, teza indukcyjna. Przepisujemy wzór, zamieniając każde en na en plus jeden. To jest nasz cel.
+22
+00:03:13.538 --> 00:03:26.306
+Punkt trzeci, teza indukcyjna. Przepisujemy wzór, zamieniając każde en na en plus jeden, w nawiasie. To jest nasz cel: zaczniemy od lewej strony tezy i dojdziemy do prawej.
 
-26
-00:03:58.970 --> 00:04:06.002
-Plan jest prosty: zaczynamy od lewej strony tezy, korzystamy po drodze z założenia, i dochodzimy do prawej strony tezy.
-
-27
-00:04:06.852 --> 00:04:15.012
+23
+00:03:27.156 --> 00:03:35.316
 Punkt czwarty, dowód kroku. Na górze mamy założenie i cel. Zaczynamy od lewej strony tezy.
 
+24
+00:03:35.766 --> 00:03:47.070
+Odrywamy ostatni czynnik, ten dla i równego en plus jeden. Zostaje iloczyn do en, który znamy z założenia, razy dwa razy, w nawiasie, en plus jeden.
+
+25
+00:03:47.520 --> 00:03:54.240
+Teraz podstawiamy założenie: iloczyn do en zastępujemy przez dwa do potęgi en, razy en silnia.
+
+26
+00:03:54.690 --> 00:04:01.434
+Przestawiamy czynniki: dwójkę łączymy z dwa do potęgi en, a en plus jeden łączymy z en silnia.
+
+27
+00:04:01.884 --> 00:04:13.932
+Dwa do potęgi en, razy dwa, to dwa do potęgi en plus jeden. A en silnia razy en plus jeden, to silnia z en plus jeden. Otrzymaliśmy prawą stronę tezy.
+
 28
-00:04:15.462 --> 00:04:25.518
-Odrywamy ostatni czynnik, ten dla i równego en plus jeden. Zostaje iloczyn do en, który znamy z założenia, razy dwa razy en plus jeden.
-
-29
-00:04:25.968 --> 00:04:31.920
-Teraz podstawiamy założenie: iloczyn do en zastępujemy przez dwa do en razy en silnia.
-
-30
-00:04:32.370 --> 00:04:38.850
-Przestawiamy czynniki: dwójkę łączymy z dwa do en, a en plus jeden łączymy z en silnia.
-
-31
-00:04:39.300 --> 00:04:50.196
-Dwa do en razy dwa, to dwa do en plus jeden. A en silnia razy en plus jeden, to en plus jeden silnia. Otrzymaliśmy prawą stronę tezy.
-
-32
-00:04:50.646 --> 00:04:55.062
+00:04:14.382 --> 00:04:18.798
 Lewa strona równa się prawej, więc krok indukcyjny jest udowodniony.
 
-33
-00:04:55.912 --> 00:05:06.328
+29
+00:04:19.648 --> 00:04:30.064
 Punkt piąty, wniosek. Na mocy zasady indukcji matematycznej wzór jest prawdziwy dla każdego en większego lub równego jeden. Koniec dowodu.
 
-34
-00:05:06.778 --> 00:05:14.410
+30
+00:04:30.514 --> 00:04:38.146
 Tak wygląda cały dowód, który piszesz na kolokwium: baza, założenie, teza, dowód kroku i wniosek.
 
+31
+00:04:38.996 --> 00:04:51.716
+Krótko o drugim typie zadań: podzielność. Udowodnimy, że trzy dzieli liczbę siedem do potęgi en, minus jeden. Trzy dzieli liczbę, gdy jest ona równa trzy razy jakaś liczba całkowita ka.
+
+32
+00:04:52.166 --> 00:04:56.390
+Baza: siedem minus jeden to sześć, czyli trzy razy dwa.
+
+33
+00:04:56.840 --> 00:05:02.144
+Założenie: siedem do potęgi en, minus jeden, równa się trzy ka.
+
+34
+00:05:02.594 --> 00:05:07.250
+Teza: trzy dzieli siedem do potęgi en plus jeden, minus jeden.
+
 35
-00:05:15.260 --> 00:05:22.796
-Krótko o drugim typie zadań: podzielność. Udowodnimy, że trzy dzieli siedem do potęgi en minus jeden.
+00:05:07.700 --> 00:05:12.668
+W kroku odejmujemy i dodajemy siedem, żeby pojawiło się wyrażenie z założenia.
 
 36
-00:05:23.246 --> 00:05:32.102
-Trzy dzieli liczbę, gdy jest ona równa trzy razy jakaś liczba całkowita ka. Baza: siedem minus jeden to sześć, czyli trzy razy dwa.
-
-37
-00:05:32.552 --> 00:05:36.728
-Założenie: siedem do en minus jeden równa się trzy ka.
-
-38
-00:05:37.178 --> 00:05:45.650
-W kroku bierzemy siedem do en plus jeden, minus jeden. Odejmujemy i dodajemy siedem, żeby pojawiło się wyrażenie z założenia.
-
-39
-00:05:46.100 --> 00:05:51.932
+00:05:13.118 --> 00:05:18.950
 Wyciągamy siedem przed nawias. W nawiasie jest dokładnie wyrażenie z założenia.
 
-40
-00:05:52.382 --> 00:06:01.742
-Podstawiamy trzy ka i wyciągamy trójkę przed nawias. W nawiasie jest liczba całkowita, więc trzy dzieli siedem do en plus jeden, minus jeden.
+37
+00:05:19.400 --> 00:05:25.784
+Podstawiamy trzy ka i wyciągamy trójkę przed nawias. W nawiasie jest liczba całkowita.
 
-41
-00:06:02.192 --> 00:06:11.072
-Ogólny trik w podzielności: przekształć wyrażenie dla en plus jeden tak, żeby pojawiło się całe wyrażenie z założenia, a reszta była wielokrotnością dzielnika.
+38
+00:05:26.234 --> 00:05:39.170
+Wniosek: na mocy zasady indukcji, trzy dzieli siedem do potęgi en, minus jeden, dla każdego en. Ogólny trik: wyłoń całe wyrażenie z założenia, a resztę zapisz jako wielokrotność dzielnika.
 
-42
-00:06:11.922 --> 00:06:20.562
-Podsumujmy. Dowód indukcyjny to zawsze pięć punktów: baza, założenie, teza, dowód kroku i wniosek.
-
-43
-00:06:21.012 --> 00:06:30.108
+39
+00:05:40.020 --> 00:05:49.116
 Najczęstsze błędy to: brak bazy, zakładanie tezy zamiast jej dowodzenia, i złe rozpisanie wyrazu dla en plus jeden, na przykład zgubione nawiasy.
 
-44
-00:06:30.558 --> 00:06:37.590
+40
+00:05:49.566 --> 00:05:56.598
 Jedno zdanie na koniec: indukcja to domino. Baza i krok razem dają prawdę dla wszystkich en.
 
