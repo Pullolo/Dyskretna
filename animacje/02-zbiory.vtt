@@ -85,98 +85,110 @@ Odwrotność: zbiór razem z dopełnieniem daje całą przestrzeń, a ich częś
 Identyczność: dodanie zbioru pustego albo przecięcie z przestrzenią niczego nie zmienia.
 
 22
-00:02:33.474 --> 00:02:39.858
-Pochłanianie: A suma, A iloczyn B, to po prostu A. Kawałek A dosypany do A niczego nie zmienia.
+00:02:33.474 --> 00:02:39.786
+Pochłanianie: Suma A i części wspólnej A i B to po prostu A. Kawałek A dosypany do A niczego nie zmienia.
 
 23
-00:02:40.308 --> 00:02:50.076
-Zobaczmy pierwsze prawo de Morgana na rysunku. Dopełnienie sumy to obszar poza oboma kółkami. Iloczyn dopełnień to dokładnie ten sam obszar.
+00:02:40.236 --> 00:02:47.388
+Zobaczmy pierwsze prawo de Morgana na rysunku. Po lewej dopełnienie sumy: obszar poza oboma kółkami.
 
 24
-00:02:50.926 --> 00:02:57.550
-Zadanie z zeszłorocznego kolokwium: zapisz w najprostszej postaci wyrażenie: A suma B, minus A.
+00:02:47.838 --> 00:02:54.822
+Po prawej budujemy iloczyn dopełnień. Najpierw dopełnienie A, czyli wszystko poza kółkiem A.
 
 25
-00:02:58.000 --> 00:03:02.296
-Krok pierwszy: różnicę zamieniamy na iloczyn z dopełnieniem A.
+00:02:55.272 --> 00:03:02.328
+Teraz dokładamy dopełnienie B, czyli wszystko poza kółkiem B. Tam, gdzie kolory się nakładają, jest część wspólna.
 
 26
-00:03:02.746 --> 00:03:08.434
-Krok drugi: rozdzielność. Wymnażamy dopełnienie A przez nawias.
+00:03:02.778 --> 00:03:12.618
+Część wspólna dopełnień to obszar poza oboma kółkami. Dokładnie to samo co po lewej. Kreska rozcina się, a suma zmienia się w iloczyn.
 
 27
-00:03:08.884 --> 00:03:15.124
-Krok trzeci: A iloczyn dopełnienie A to zbiór pusty. To prawo odwrotności.
+00:03:13.468 --> 00:03:20.524
+Zadanie z zeszłorocznego kolokwium poprawkowego: zapisz w najprostszej postaci wyrażenie: A suma B, minus A.
 
 28
-00:03:15.574 --> 00:03:22.294
-Krok czwarty: suma ze zbiorem pustym niczego nie zmienia. Zostaje B iloczyn dopełnienie A.
+00:03:20.974 --> 00:03:25.270
+Krok pierwszy: różnicę zamieniamy na iloczyn z dopełnieniem A.
 
 29
-00:03:22.744 --> 00:03:27.304
-A to jest po prostu B minus A. To jest odpowiedź.
+00:03:25.720 --> 00:03:31.408
+Krok drugi: rozdzielność. Wymnażamy dopełnienie A przez nawias.
 
 30
-00:03:27.754 --> 00:03:33.010
-Sprawdźmy wynik diagramem Venna. Najpierw suma A i B.
+00:03:31.858 --> 00:03:38.098
+Krok trzeci: A iloczyn dopełnienie A to zbiór pusty. To prawo odwrotności.
 
 31
-00:03:33.460 --> 00:03:37.756
-Teraz wyrzucamy wszystko, co należy do A. Zaznaczam to na czerwono.
+00:03:38.548 --> 00:03:45.268
+Krok czwarty: suma ze zbiorem pustym niczego nie zmienia. Zostaje B iloczyn dopełnienie A.
 
 32
-00:03:38.206 --> 00:03:42.790
-Zostaje sierp kółka B poza A, czyli B minus A. Wynik się zgadza.
+00:03:45.718 --> 00:03:50.278
+A to jest po prostu B minus A. To jest odpowiedź.
 
 33
-00:03:43.240 --> 00:03:54.232
-Uwaga, częsty błąd: odpowiedź B jest zła. Weźmy A równe jeden oraz B równe jeden, dwa. Wtedy wynik to tylko dwa, a nie cały zbiór B.
+00:03:50.728 --> 00:03:55.984
+Sprawdźmy wynik diagramem Venna. Najpierw suma A i B.
 
 34
-00:03:55.082 --> 00:04:02.834
-Drugie typowe zadanie. Uprość: dopełnienie sumy A i B, suma, dopełnienie A iloczyn B.
+00:03:56.434 --> 00:04:00.730
+Teraz wyrzucamy wszystko, co należy do A. Zaznaczam to na czerwono.
 
 35
-00:04:03.284 --> 00:04:07.220
-Prawo de Morgana: dopełnienie sumy to iloczyn dopełnień.
+00:04:01.180 --> 00:04:05.764
+Zostaje sierp kółka B poza A, czyli B minus A. Wynik się zgadza.
 
 36
-00:04:07.670 --> 00:04:13.526
-Oba nawiasy zawierają dopełnienie A. Wyciągamy je przed nawias. To rozdzielność.
+00:04:06.214 --> 00:04:17.206
+Uwaga, częsty błąd: odpowiedź B jest zła. Weźmy A równe jeden oraz B równe jeden, dwa. Wtedy wynik to tylko dwa, a nie cały zbiór B.
 
 37
-00:04:13.976 --> 00:04:19.232
-Dopełnienie B suma B to cała przestrzeń. To odwrotność.
+00:04:18.056 --> 00:04:25.808
+Drugie typowe zadanie. Uprość: dopełnienie sumy A i B, suma, dopełnienie A iloczyn B.
 
 38
-00:04:19.682 --> 00:04:24.938
-Przecięcie z przestrzenią niczego nie zmienia. Wynik to dopełnienie A.
+00:04:26.258 --> 00:04:30.194
+Prawo de Morgana: dopełnienie sumy to iloczyn dopełnień.
 
 39
-00:04:25.388 --> 00:04:33.644
-Sprawdzenie na rysunku. Niebieski obszar jest poza oboma kółkami, zielony to część B poza A. Razem dają wszystko poza A.
+00:04:30.644 --> 00:04:36.500
+Oba nawiasy zawierają dopełnienie A. Wyciągamy je przed nawias. To rozdzielność.
 
 40
-00:04:34.494 --> 00:04:42.870
-Moc zbioru to liczba jego elementów. Licząc A plus B, część wspólną liczymy dwa razy, więc raz ją odejmujemy.
+00:04:36.950 --> 00:04:42.206
+Dopełnienie B suma B to cała przestrzeń. To odwrotność.
 
 41
-00:04:43.320 --> 00:04:50.928
-Dla trzech zbiorów: dodajemy pojedyncze zbiory, odejmujemy części wspólne par i dodajemy z powrotem część wspólną wszystkich trzech.
+00:04:42.656 --> 00:04:47.912
+Przecięcie z przestrzenią niczego nie zmienia. Wynik to dopełnienie A.
 
 42
-00:04:51.378 --> 00:05:02.034
-Zadanie z kolokwium: ile liczb dodatnich mniejszych od tysiąca dzieli się przez dwa, trzy lub pięć? Niech A, B i C to wielokrotności dwójki, trójki i piątki.
+00:04:48.362 --> 00:04:56.618
+Sprawdzenie na rysunku. Niebieski obszar jest poza oboma kółkami, zielony to część B poza A. Razem dają wszystko poza A.
 
 43
-00:05:02.484 --> 00:05:12.492
-Liczbę wielokrotności k dostajemy, dzieląc dziewięćset dziewięćdziesiąt dziewięć przez k i zaokrąglając w dół. Część wspólna A i B to wielokrotności sześciu.
+00:04:57.468 --> 00:05:05.844
+Moc zbioru to liczba jego elementów. Licząc A plus B, część wspólną liczymy dwa razy, więc raz ją odejmujemy.
 
 44
-00:05:12.942 --> 00:05:17.862
-Wstawiamy do wzoru. Wychodzi siedemset trzydzieści trzy.
+00:05:06.294 --> 00:05:13.902
+Dla trzech zbiorów: dodajemy pojedyncze zbiory, odejmujemy części wspólne par i dodajemy z powrotem część wspólną wszystkich trzech.
 
 45
-00:05:18.712 --> 00:05:26.536
+00:05:14.352 --> 00:05:26.040
+Zadanie z zeszłorocznego kolokwium poprawkowego: ile liczb dodatnich mniejszych od tysiąca dzieli się przez dwa, trzy lub pięć? Niech A, B i C to wielokrotności dwójki, trójki i piątki.
+
+46
+00:05:26.490 --> 00:05:36.498
+Liczbę wielokrotności k dostajemy, dzieląc dziewięćset dziewięćdziesiąt dziewięć przez k i zaokrąglając w dół. Część wspólna A i B to wielokrotności sześciu.
+
+47
+00:05:36.948 --> 00:05:41.868
+Wstawiamy do wzoru. Wychodzi siedemset trzydzieści trzy.
+
+48
+00:05:42.718 --> 00:05:50.542
 Podsumowując: zamień różnicę na iloczyn z dopełnieniem, upraszczaj tymi samymi prawami co w logice, a wynik sprawdź diagramem Venna.
 
