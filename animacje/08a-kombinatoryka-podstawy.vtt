@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.824
+Kombinatoryka odpowiada na jedno pytanie: ile? Ile jest haseł, ustawień, drużyn. Nie wypisujemy wszystkich możliwości, tylko liczymy je sprytnie.
+
+2
+00:00:11.274 --> 00:00:17.298
+Wystarczą do tego dwa proste prawa: prawo sumy i prawo iloczynu, oraz sześć gotowych wzorów.
+
+3
+00:00:18.148 --> 00:00:26.932
+Prawo sumy. Jeśli wybieramy jedną rzecz albo z jednej grupy, albo z drugiej, a grupy się nie pokrywają, to liczby możliwości dodajemy.
+
+4
+00:00:27.382 --> 00:00:35.998
+Przykład. Na ile sposobów można wybrać jednoosobową delegację parlamentu? Delegatem jest poseł albo senator.
+
+5
+00:00:36.448 --> 00:00:45.760
+Posłów jest czterystu sześćdziesięciu, senatorów stu. Nikt nie jest jednocześnie posłem i senatorem, więc dodajemy: pięćset sześćdziesiąt możliwości.
+
+6
+00:00:46.210 --> 00:00:52.402
+Jeśli grupy mają część wspólną, trzeba ją raz odjąć. Więcej w drugim filmie.
+
+7
+00:00:53.252 --> 00:01:00.068
+Prawo iloczynu. Jeśli wybór robimy w kilku krokach, to liczby możliwości w kolejnych krokach mnożymy.
+
+8
+00:01:00.518 --> 00:01:08.918
+Przykład z zajęć: ile jest trzycyfrowych liczb parzystych? Rysujemy trzy pudełka: setki, dziesiątki i jedności.
+
+9
+00:01:09.368 --> 00:01:18.872
+Zaczynamy od pudełek z warunkami. Na miejscu setek nie może stać zero, bo liczba nie byłaby trzycyfrowa. Zostaje dziewięć cyfr.
+
+10
+00:01:19.322 --> 00:01:23.882
+Dziesiątki to dowolna cyfra od zera do dziewięciu: dziesięć możliwości.
+
+11
+00:01:24.332 --> 00:01:32.396
+Jedności decydują o parzystości: zero, dwa, cztery, sześć albo osiem. Pięć możliwości.
+
+12
+00:01:32.846 --> 00:01:37.814
+Mnożymy: dziewięć razy dziesięć razy pięć, czyli czterysta pięćdziesiąt liczb.
+
+13
+00:01:38.664 --> 00:01:44.208
+Są trzy rodzaje pojemników. Różnią się kolejnością i powtórzeniami.
+
+14
+00:01:44.658 --> 00:01:52.122
+Zbiór: kolejność nie ma znaczenia i nic się nie powtarza. Jak drużyna: liczy się, kto w niej jest.
+
+15
+00:01:52.572 --> 00:02:01.524
+Multizbiór: kolejność dalej nie ma znaczenia, ale elementy mogą się powtarzać. Jak koszyk z pączkami: trzy z budyniem i trzy z różą.
+
+16
+00:02:01.974 --> 00:02:13.374
+Ciąg: kolejność ma znaczenie. Zbiór jeden dwa trzy to ten sam zbiór co trzy jeden dwa, ale ciąg jeden dwa trzy to inny ciąg niż trzy jeden dwa. Tak działa kod PIN czy kolejka.
+
+17
+00:02:14.224 --> 00:02:27.592
+Teraz najważniejsze: jak wybrać właściwy wzór. Zadajemy trzy pytania, zawsze w tej kolejności. Pierwsze: czy kolejność ma znaczenie? Czyli czy zamiana dwóch elementów daje inny wynik?
+
+18
+00:02:28.042 --> 00:02:38.482
+Jeśli kolejność jest ważna, pytamy: czy ustawiamy wszystkie elementy? Jeśli wszystkie, to permutacje. Jeśli tylko część, to wariacje.
+
+19
+00:02:38.932 --> 00:02:55.252
+Ostatnie pytanie: czy są powtórzenia? Jeśli nie, wzór bez kreski, jeśli tak, z kreską. Przy permutacjach znaczy to: czy są jednakowe przedmioty. Przy wariacjach i kombinacjach: czy ten sam element można wybrać kilka razy.
+
+20
+00:02:55.702 --> 00:03:04.870
+Gdy kolejność nie jest ważna, mamy kombinacje. Bez powtórzeń to zwykły symbol n po k, z powtórzeniami n plus k minus jeden po k.
+
+21
+00:03:05.320 --> 00:03:08.656
+Zobaczmy po jednym przykładzie na każdy z sześciu.
+
+22
+00:03:09.506 --> 00:03:13.394
+Na ile sposobów można ustawić pięć różnych książek na półce?
+
+23
+00:03:13.844 --> 00:03:21.764
+Kolejność jest ważna. Ustawiamy wszystkie książki. Nic się nie powtarza, bo książki są różne.
+
+24
+00:03:22.214 --> 00:03:29.966
+To permutacja: pięć silnia, czyli pięć razy cztery razy trzy razy dwa razy jeden. Sto dwadzieścia ustawień.
+
+25
+00:03:30.816 --> 00:03:35.232
+Ile różnych słów można ułożyć, przestawiając litery słowa kajak?
+
+26
+00:03:35.682 --> 00:03:43.818
+Kolejność liter jest ważna i używamy wszystkich pięciu. Ale litery się powtarzają: są dwie litery K i dwie litery A.
+
+27
+00:03:44.268 --> 00:03:52.788
+Pięć silnia dzielimy przez dwa silnia razy dwa silnia, bo zamiana miejscami dwóch jednakowych liter nie daje nowego słowa. Wychodzi trzydzieści.
+
+28
+00:03:53.638 --> 00:03:58.750
+Na ile sposobów można rozdać złoto, srebro i brąz wśród dziesięciu biegaczy?
+
+29
+00:03:59.200 --> 00:04:09.184
+Kolejność jest ważna: złoto to nie to samo co brąz. Wybieramy tylko trzech z dziesięciu. Nikt nie dostanie dwóch medali, więc bez powtórzeń.
+
+30
+00:04:09.634 --> 00:04:15.106
+To wariacja bez powtórzeń: dziesięć razy dziewięć razy osiem, czyli siedemset dwadzieścia.
+
+31
+00:04:15.956 --> 00:04:18.764
+Ile jest czterocyfrowych kodów PIN?
+
+32
+00:04:19.214 --> 00:04:27.542
+Kolejność cyfr jest ważna. Mamy cztery miejsca, a cyfry mogą się powtarzać, na przykład kod jeden jeden jeden jeden.
+
+33
+00:04:27.992 --> 00:04:35.672
+Na każde z czterech miejsc wstawiamy jedną z dziesięciu cyfr. Dziesięć do potęgi czwartej, czyli dziesięć tysięcy.
+
+34
+00:04:36.522 --> 00:04:40.578
+Na ile sposobów można wybrać trzyosobowy zespół z dwudziestu osób?
+
+35
+00:04:41.028 --> 00:04:50.748
+Kolejność nie jest ważna: zespół Ania, Bartek, Celina to ten sam zespół co Celina, Ania, Bartek. Nikogo nie wybieramy dwa razy.
+
+36
+00:04:51.198 --> 00:05:03.726
+To kombinacja: dwadzieścia po trzy. Liczymy dwadzieścia razy dziewiętnaście razy osiemnaście i dzielimy przez trzy silnia, bo każdą trójkę policzylibyśmy w sześciu kolejnościach. Wychodzi tysiąc sto czterdzieści.
+
+37
+00:05:04.576 --> 00:05:09.496
+Na ile sposobów można kupić sześć pączków, jeśli w cukierni są cztery rodzaje?
+
+38
+00:05:09.946 --> 00:05:17.770
+Kolejność wkładania do torby nie jest ważna. Ale rodzaje mogą się powtarzać, możemy wziąć na przykład sześć takich samych.
+
+39
+00:05:18.220 --> 00:05:30.628
+To kombinacja z powtórzeniami: n plus k minus jeden po k, czyli dziewięć po sześć. Wychodzi osiemdziesiąt cztery. Skąd ten wzór, zobaczymy w drugim filmie przy kulkach i przegródkach.
+
+40
+00:05:31.478 --> 00:05:38.798
+Podsumujmy sześć obiektów w jednej tabeli. Permutacje i wariacje to ciągi, kombinacje to zbiory.
+
+41
+00:05:39.248 --> 00:05:48.296
+Zawsze zadawaj trzy pytania: czy kolejność jest ważna, czy bierzemy wszystkie elementy i czy elementy mogą się powtarzać. Odpowiedzi wskażą wzór.
+

@@ -1,0 +1,182 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.808
+Zbiór to jakby worek z elementami. Liczy się tylko to, co jest w środku.
+
+2
+00:00:06.258 --> 00:00:11.706
+Piszemy: trzy należy do A. Natomiast siedem nie należy do A.
+
+3
+00:00:12.156 --> 00:00:19.356
+Kolejność i powtórzenia nie mają znaczenia. Te trzy zapisy to ten sam zbiór, który ma trzy elementy.
+
+4
+00:00:19.806 --> 00:00:25.470
+Zbiór pusty nie ma żadnego elementu. Oznaczamy go przekreślonym kółkiem.
+
+5
+00:00:25.920 --> 00:00:35.616
+Przestrzeń U to wszystko, o czym mówimy w zadaniu. Na rysunku to prostokąt, a zbiory to kółka. Taki rysunek to diagram Venna.
+
+6
+00:00:36.066 --> 00:00:42.018
+A jest podzbiorem B, gdy każdy element A jest też elementem B. Kółko A leży całe w kółku B.
+
+7
+00:00:42.468 --> 00:00:49.596
+Dwa zbiory są równe, gdy mają dokładnie te same elementy. Czyli każdy z nich zawiera się w drugim.
+
+8
+00:00:50.446 --> 00:00:55.390
+Suma A i B to wszystko, co jest w A lub w B. Zamalowane są oba kółka.
+
+9
+00:00:55.840 --> 00:01:02.488
+Iloczyn, czyli część wspólna, to elementy, które są i w A, i w B. Zostaje tylko środek.
+
+10
+00:01:02.938 --> 00:01:09.778
+Różnica A minus B to elementy z A, których nie ma w B. Z kółka A wycinamy środek.
+
+11
+00:01:10.228 --> 00:01:16.108
+Dopełnienie A to wszystko z przestrzeni, co nie należy do A. Prowadzący oznacza je kreską nad literą.
+
+12
+00:01:16.558 --> 00:01:23.494
+Różnica symetryczna to elementy, które należą do dokładnie jednego ze zbiorów. Środek odpada.
+
+13
+00:01:23.944 --> 00:01:33.928
+Przykład. W przestrzeni od jednego do ośmiu bierzemy A równe jeden, dwa, trzy, cztery oraz B równe trzy, cztery, pięć, sześć.
+
+14
+00:01:34.378 --> 00:01:39.946
+Zwróć uwagę: A minus B to coś innego niż B minus A. Kolejność w różnicy ma znaczenie.
+
+15
+00:01:40.796 --> 00:01:51.980
+Każde działanie na zbiorach to spójnik logiczny. Niech a oznacza: x należy do A. Wtedy suma to lub, iloczyn to i, a dopełnienie to negacja.
+
+16
+00:01:52.430 --> 00:01:56.318
+Przestrzeń odpowiada prawdzie, a zbiór pusty fałszowi.
+
+17
+00:01:56.768 --> 00:02:07.760
+Najważniejszy trik: różnicę zamieniamy na iloczyn z dopełnieniem. A minus B to A iloczyn dopełnienie B. Dzięki temu każde prawo logiki działa też dla zbiorów.
+
+18
+00:02:08.610 --> 00:02:14.706
+Prawa de Morgana: kreska nad nawiasem wchodzi do środka i zamienia sumę na iloczyn, a iloczyn na sumę.
+
+19
+00:02:15.156 --> 00:02:20.844
+Rozdzielność: możemy wymnażać nawiasy, ale też wyciągać wspólny zbiór przed nawias.
+
+20
+00:02:21.294 --> 00:02:27.318
+Odwrotność: zbiór razem z dopełnieniem daje całą przestrzeń, a ich część wspólna jest pusta.
+
+21
+00:02:27.768 --> 00:02:33.024
+Identyczność: dodanie zbioru pustego albo przecięcie z przestrzenią niczego nie zmienia.
+
+22
+00:02:33.474 --> 00:02:39.858
+Pochłanianie: A suma, A iloczyn B, to po prostu A. Kawałek A dosypany do A niczego nie zmienia.
+
+23
+00:02:40.308 --> 00:02:50.076
+Zobaczmy pierwsze prawo de Morgana na rysunku. Dopełnienie sumy to obszar poza oboma kółkami. Iloczyn dopełnień to dokładnie ten sam obszar.
+
+24
+00:02:50.926 --> 00:02:57.550
+Zadanie z zeszłorocznego kolokwium: zapisz w najprostszej postaci wyrażenie: A suma B, minus A.
+
+25
+00:02:58.000 --> 00:03:02.296
+Krok pierwszy: różnicę zamieniamy na iloczyn z dopełnieniem A.
+
+26
+00:03:02.746 --> 00:03:08.434
+Krok drugi: rozdzielność. Wymnażamy dopełnienie A przez nawias.
+
+27
+00:03:08.884 --> 00:03:15.124
+Krok trzeci: A iloczyn dopełnienie A to zbiór pusty. To prawo odwrotności.
+
+28
+00:03:15.574 --> 00:03:22.294
+Krok czwarty: suma ze zbiorem pustym niczego nie zmienia. Zostaje B iloczyn dopełnienie A.
+
+29
+00:03:22.744 --> 00:03:27.304
+A to jest po prostu B minus A. To jest odpowiedź.
+
+30
+00:03:27.754 --> 00:03:33.010
+Sprawdźmy wynik diagramem Venna. Najpierw suma A i B.
+
+31
+00:03:33.460 --> 00:03:37.756
+Teraz wyrzucamy wszystko, co należy do A. Zaznaczam to na czerwono.
+
+32
+00:03:38.206 --> 00:03:42.790
+Zostaje sierp kółka B poza A, czyli B minus A. Wynik się zgadza.
+
+33
+00:03:43.240 --> 00:03:54.232
+Uwaga, częsty błąd: odpowiedź B jest zła. Weźmy A równe jeden oraz B równe jeden, dwa. Wtedy wynik to tylko dwa, a nie cały zbiór B.
+
+34
+00:03:55.082 --> 00:04:02.834
+Drugie typowe zadanie. Uprość: dopełnienie sumy A i B, suma, dopełnienie A iloczyn B.
+
+35
+00:04:03.284 --> 00:04:07.220
+Prawo de Morgana: dopełnienie sumy to iloczyn dopełnień.
+
+36
+00:04:07.670 --> 00:04:13.526
+Oba nawiasy zawierają dopełnienie A. Wyciągamy je przed nawias. To rozdzielność.
+
+37
+00:04:13.976 --> 00:04:19.232
+Dopełnienie B suma B to cała przestrzeń. To odwrotność.
+
+38
+00:04:19.682 --> 00:04:24.938
+Przecięcie z przestrzenią niczego nie zmienia. Wynik to dopełnienie A.
+
+39
+00:04:25.388 --> 00:04:33.644
+Sprawdzenie na rysunku. Niebieski obszar jest poza oboma kółkami, zielony to część B poza A. Razem dają wszystko poza A.
+
+40
+00:04:34.494 --> 00:04:42.870
+Moc zbioru to liczba jego elementów. Licząc A plus B, część wspólną liczymy dwa razy, więc raz ją odejmujemy.
+
+41
+00:04:43.320 --> 00:04:50.928
+Dla trzech zbiorów: dodajemy pojedyncze zbiory, odejmujemy części wspólne par i dodajemy z powrotem część wspólną wszystkich trzech.
+
+42
+00:04:51.378 --> 00:05:02.034
+Zadanie z kolokwium: ile liczb dodatnich mniejszych od tysiąca dzieli się przez dwa, trzy lub pięć? Niech A, B i C to wielokrotności dwójki, trójki i piątki.
+
+43
+00:05:02.484 --> 00:05:12.492
+Liczbę wielokrotności k dostajemy, dzieląc dziewięćset dziewięćdziesiąt dziewięć przez k i zaokrąglając w dół. Część wspólna A i B to wielokrotności sześciu.
+
+44
+00:05:12.942 --> 00:05:17.862
+Wstawiamy do wzoru. Wychodzi siedemset trzydzieści trzy.
+
+45
+00:05:18.712 --> 00:05:26.536
+Podsumowując: zamień różnicę na iloczyn z dopełnieniem, upraszczaj tymi samymi prawami co w logice, a wynik sprawdź diagramem Venna.
+

@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.728
+Funkcja to szczególna relacja. Każdemu elementowi zbioru X przypisuje dokładnie jeden element zbioru Y.
+
+2
+00:00:08.178 --> 00:00:18.786
+Narysujmy to strzałkami. Z każdego punktu po lewej wychodzi dokładnie jedna strzałka. Do punktów po prawej może dochodzić dowolnie wiele strzałek, także żadna.
+
+3
+00:00:19.236 --> 00:00:28.140
+A to nie są funkcje. Po lewej jedynka ma dwie strzałki, czyli dwie wartości. Po prawej trójka nie ma żadnej strzałki.
+
+4
+00:00:28.590 --> 00:00:35.022
+Podsumujmy: z każdego x wychodzi dokładnie jedna strzałka. Ani zero, ani dwie.
+
+5
+00:00:35.872 --> 00:00:41.272
+Teraz patrzymy na prawą stronę, czyli na to, ile strzałek dochodzi do każdego y.
+
+6
+00:00:41.722 --> 00:00:50.530
+Iniekcja, czyli funkcja różnowartościowa: do każdego y dochodzi co najwyżej jedna strzałka. Różne argumenty dają różne wartości.
+
+7
+00:00:50.980 --> 00:00:58.948
+Surjekcja, czyli funkcja na: do każdego y dochodzi co najmniej jedna strzałka. Nikt po prawej nie zostaje sam.
+
+8
+00:00:59.398 --> 00:01:07.654
+Bijekcja to iniekcja i surjekcja naraz: do każdego y dochodzi dokładnie jedna strzałka. Elementy łączą się w idealne pary.
+
+9
+00:01:08.104 --> 00:01:21.784
+Jak to obalić? Weźmy x kwadrat na liczbach rzeczywistych. f od jedynki równa się f od minus jedynki, więc to nie iniekcja. Minus jeden nie jest kwadratem żadnej liczby, więc to nie surjekcja.
+
+10
+00:01:22.234 --> 00:01:35.146
+Żeby udowodnić iniekcję, zakładamy f od x jeden równa się f od x dwa i dochodzimy do x jeden równa się x dwa. Żeby udowodnić surjekcję, bierzemy dowolne y i rozwiązujemy f od x równa się y.
+
+11
+00:01:35.996 --> 00:01:41.924
+Złożenie f po g to f od g od x. Uwaga: najpierw działa g, potem f.
+
+12
+00:01:42.374 --> 00:01:54.254
+Na przykład f od x to x plus jeden, a g od x to dwa x. Wtedy f po g to dwa x plus jeden, a g po f to dwa x plus dwa. Kolejność ma znaczenie.
+
+13
+00:01:54.704 --> 00:02:06.416
+Funkcja odwrotna odwraca strzałki. Istnieje tylko dla bijekcji. Dla f od x równe dwa x plus trzy wyliczamy x z równania i dostajemy y minus trzy, przez dwa.
+
+14
+00:02:07.266 --> 00:02:16.506
+Druga część: asymptotyka. Interesuje nas, jak szybko rośnie funkcja dla bardzo dużych n. Pomijamy stałe i to, co dzieje się na początku.
+
+15
+00:02:16.956 --> 00:02:28.980
+Na wykresie niebieska funkcja to trzy n kwadrat plus pięć n. Żółta to cztery n kwadrat. Na początku niebieska jest wyżej. Na przykład dla n równego dwa: dwadzieścia dwa kontra szesnaście.
+
+16
+00:02:29.430 --> 00:02:41.670
+Ale od n równego pięć żółta nie jest już nigdy niżej. Dla n równego pięć obie są równe sto. To właśnie znaczy O duże: od pewnego n zero funkcja f leży nie wyżej niż c razy g.
+
+17
+00:02:42.120 --> 00:02:52.704
+Formalnie: f jest O duże od g, jeśli istnieje stała c większa od zera i próg n zero, takie że dla każdego n od n zero, f od n jest mniejsze lub równe c razy g od n.
+
+18
+00:02:53.154 --> 00:02:58.602
+Omega to ograniczenie z dołu: f jest większe lub równe c razy g. Rośnie nie wolniej niż g.
+
+19
+00:02:59.052 --> 00:03:05.292
+Theta to oba naraz: f jest uwięzione między c jeden razy g a c dwa razy g. Rosną tak samo szybko.
+
+20
+00:03:06.142 --> 00:03:16.558
+Zadanie w stylu kolokwium. Wykaż, że trzy n kwadrat plus pięć n jest O duże od n kwadrat. Dla stałej c równej cztery wyznacz n zero.
+
+21
+00:03:17.008 --> 00:03:24.592
+Krok pierwszy: zapisujemy nierówność z definicji. Cztery n kwadrat ma być większe lub równe f od n.
+
+22
+00:03:25.042 --> 00:03:32.794
+Krok drugi: przenosimy wszystko na jedną stronę. Zostaje n kwadrat minus pięć n, większe lub równe zero.
+
+23
+00:03:33.244 --> 00:03:43.828
+Krok trzeci: wyciągamy n przed nawias. Ponieważ n jest dodatnie, nierówność zachodzi, gdy n minus pięć jest nieujemne, czyli dla n co najmniej pięć.
+
+24
+00:03:44.278 --> 00:03:55.870
+Krok czwarty: sprawdzamy. Dla n równego cztery: sześćdziesiąt cztery kontra sześćdziesiąt osiem, nie działa. Dla n równego pięć: sto kontra sto, działa.
+
+25
+00:03:56.320 --> 00:04:03.832
+Wniosek: n zero równa się pięć. Zatem trzy n kwadrat plus pięć n jest O duże od n kwadrat.
+
+26
+00:04:04.282 --> 00:04:13.210
+Uwaga: wybór c może być inny. Dla c równego osiem wystarczy n zero równe jeden, bo pięć n jest nie większe niż pięć n kwadrat.
+
+27
+00:04:13.660 --> 00:04:20.596
+Z dołu też łatwo: trzy n kwadrat jest zawsze nie większe niż f. Więc f jest też Omega, a razem Theta od n kwadrat.
+
+28
+00:04:21.446 --> 00:04:33.830
+Tę kolejność warto znać na pamięć: stała, logarytm, pierwiastek, n, n log n, n kwadrat, n do trzeciej, dwa do n, trzy do n, n silnia i n do potęgi n.
+
+29
+00:04:34.280 --> 00:04:41.096
+Reguły upraszczania: pomijamy stałe, w sumie zostawiamy najszybszy składnik, a podstawa logarytmu nie ma znaczenia.
+
+30
+00:04:41.546 --> 00:04:54.098
+W razie wątpliwości liczymy granicę ilorazu. Zero oznacza, że f rośnie wolniej. Stała dodatnia oznacza Theta. Nieskończoność oznacza, że f rośnie szybciej.
+
+31
+00:04:54.548 --> 00:05:04.484
+Na przykład trzy do n przez dwa do n to półtora do n, co dąży do nieskończoności. Więc trzy do n rośnie szybciej niż dwa do n, choć obie są wykładnicze.
+
+32
+00:05:05.334 --> 00:05:17.958
+Funkcja: z każdego x dokładnie jedna strzałka. Iniekcja: do każdego y najwyżej jedna. Surjekcja: co najmniej jedna. Bijekcja: dokładnie jedna.
+
+33
+00:05:18.408 --> 00:05:27.912
+O duże: znajdź stałą c i próg n zero, od którego f jest pod c razy g. Kolejność wzrostu: logarytm, potęgi, wykładnicze, silnia.
+
+34
+00:05:28.362 --> 00:05:35.130
+W jednym zdaniu: funkcja to strzałki, a asymptotyka mówi, która funkcja wygrywa wyścig dla dużych n.
+

@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.032
+Logika zaczyna się od zdań. Zdanie to stwierdzenie, które jest albo prawdziwe, albo fałszywe.
+
+2
+00:00:07.482 --> 00:00:11.874
+Poznań leży w Polsce. To zdanie prawdziwe.
+
+3
+00:00:12.324 --> 00:00:17.748
+Dwa plus dwa równa się pięć. To też zdanie, tylko fałszywe.
+
+4
+00:00:18.198 --> 00:00:24.894
+Pytanie, na przykład: gdzie leży Poznań, nie jest zdaniem. Nie ma czego ocenić.
+
+5
+00:00:25.344 --> 00:00:33.600
+A zdanie: x jest liczbą parzystą, to funkcja zdaniowa. Staje się zdaniem dopiero, gdy za x wstawimy liczbę.
+
+6
+00:00:34.450 --> 00:00:43.666
+Zdania łączymy spójnikami. Jest pięć podstawowych: negacja, koniunkcja, alternatywa, implikacja i równoważność.
+
+7
+00:00:44.116 --> 00:00:50.284
+Negacja po prostu odwraca wartość. Z prawdy robi fałsz, a z fałszu prawdę.
+
+8
+00:00:51.134 --> 00:01:00.614
+Tablica prawdy pokazuje wynik dla każdej kombinacji. Dla dwóch zdań są cztery: zero zero, zero jeden, jeden zero i jeden jeden.
+
+9
+00:01:01.064 --> 00:01:09.776
+Koniunkcja, czyli i, jest prawdziwa tylko wtedy, gdy oba zdania są prawdziwe. Jedyna jedynka stoi w ostatnim wierszu.
+
+10
+00:01:10.226 --> 00:01:18.146
+Alternatywa, czyli lub, jest fałszywa tylko wtedy, gdy oba zdania są fałszywe. Wystarczy jedna prawda.
+
+11
+00:01:18.596 --> 00:01:23.492
+Implikacja jest fałszywa tylko w jednym przypadku: gdy z prawdy wynika fałsz.
+
+12
+00:01:23.942 --> 00:01:35.534
+Pomyśl o obietnicy: jeśli zdasz, dostaniesz rower. Obietnica jest złamana tylko wtedy, gdy zdałeś, a roweru nie ma. Gdy nie zdałeś, nikt cię nie oszukał.
+
+13
+00:01:35.984 --> 00:01:40.688
+Równoważność jest prawdziwa, gdy obie strony mają taką samą wartość.
+
+14
+00:01:41.138 --> 00:01:48.554
+Zapamiętaj wyjątkowe wiersze. Koniunkcja ma jedyną jedynkę, alternatywa i implikacja mają jedyne zero.
+
+15
+00:01:49.404 --> 00:02:00.516
+Prowadzący pokazuje jeszcze trzy spójniki. Alternatywa wykluczająca, czyli ksor, jest prawdziwa, gdy wartości są różne. To zaprzeczona równoważność.
+
+16
+00:02:00.966 --> 00:02:09.294
+Nand, u prowadzącego dysjunkcja, to zaprzeczona koniunkcja. Jest fałszywa tylko wtedy, gdy oba zdania są prawdziwe.
+
+17
+00:02:09.744 --> 00:02:19.008
+Nor, czyli binegacja, to zaprzeczona alternatywa: ani p, ani q. Jest prawdziwa tylko wtedy, gdy oba są fałszywe.
+
+18
+00:02:19.858 --> 00:02:26.146
+Kolumna wyniku ma cztery miejsca, więc możliwych spójników jest dwa do potęgi czwartej, czyli szesnaście.
+
+19
+00:02:26.596 --> 00:02:34.348
+Metoda jest prosta: policz jedynki w kolumnie. Jeśli jest tylko jedno zero, patrz, w którym wierszu stoi.
+
+20
+00:02:34.798 --> 00:02:42.166
+Jeśli jest tylko jedna jedynka, to spójnik typu i. Na przykład jedynka w wierszu jeden jeden to koniunkcja.
+
+21
+00:02:42.616 --> 00:02:49.696
+Gdy są dwie jedynki, porównaj z kolumnami p i q. Jedynki przy równych wartościach to równoważność, a przy różnych to ksor.
+
+22
+00:02:50.546 --> 00:03:01.634
+Przykład. Tu są trzy jedynki i jedno zero, w wierszu p równe jeden, q równe zero. Z prawdy wynika fałsz, więc to implikacja p implikuje q.
+
+23
+00:03:02.084 --> 00:03:14.828
+Uwaga na kierunek. Tutaj zero stoi tam, gdzie p jest fałszywe, a q prawdziwe. Poprzednikiem jest ta zmienna, która ma jedynkę, czyli q. To q implikuje p.
+
+24
+00:03:15.678 --> 00:03:23.790
+Upraszczamy za pomocą praw logicznych. Najważniejsze jest prawo implikacji: p implikuje q to to samo, co nie p lub q.
+
+25
+00:03:24.240 --> 00:03:28.080
+Prawo podwójnego zaprzeczenia: dwa przeczenia się znoszą.
+
+26
+00:03:28.530 --> 00:03:33.570
+Prawa identyczności: p lub fałsz to p, a p i prawda to też p.
+
+27
+00:03:34.020 --> 00:03:39.444
+Prawa de Morgana: negacja wchodzi do nawiasu i zamienia i na lub, a lub na i.
+
+28
+00:03:39.894 --> 00:03:44.982
+I jeszcze: p lub nie p to zawsze prawda, a p i nie p to zawsze fałsz.
+
+29
+00:03:45.832 --> 00:03:55.096
+Teraz zadanie z kolokwium poprawkowego. Przekształć do najprostszej postaci: nie p implikuje, w nawiasie, nie q implikuje fałsz.
+
+30
+00:03:55.946 --> 00:04:03.146
+F to stała, zawsze fałsz. Zaczynamy od wewnętrznej implikacji: nie q implikuje fałsz.
+
+31
+00:04:03.596 --> 00:04:11.060
+Prawo implikacji: negujemy poprzednik i stawiamy lub. Z nie q implikuje fałsz robi się nie nie q lub fałsz.
+
+32
+00:04:11.510 --> 00:04:16.358
+Podwójne zaprzeczenie się znosi. Nie nie q to po prostu q.
+
+33
+00:04:16.808 --> 00:04:21.608
+q lub fałsz to po prostu q. To prawo identyczności.
+
+34
+00:04:22.058 --> 00:04:30.722
+Teraz zewnętrzna implikacja. Znowu prawo implikacji: negujemy poprzednik, czyli nie p, i dostajemy nie nie p lub q.
+
+35
+00:04:31.172 --> 00:04:38.636
+I ostatni raz podwójne zaprzeczenie. Odpowiedź: całe wyrażenie jest równoważne alternatywie p lub q.
+
+36
+00:04:39.486 --> 00:04:47.478
+Wynik zawsze warto sprawdzić tablicą prawdy. Liczymy kolumny od środka. Najpierw nie p i nie q.
+
+37
+00:04:47.928 --> 00:04:57.144
+Nie q implikuje fałsz. Implikacja ze zdaniem fałszywym na końcu jest prawdziwa tylko wtedy, gdy poprzednik jest fałszywy, czyli gdy q jest prawdziwe.
+
+38
+00:04:57.594 --> 00:05:05.850
+Całość: nie p implikuje to, co policzyliśmy. Fałsz wychodzi tylko w pierwszym wierszu, gdzie z prawdy wynika fałsz.
+
+39
+00:05:06.300 --> 00:05:17.148
+Kolumna to zero, jeden, jeden, jeden. Jedyne zero w wierszu zero zero, a to jest alternatywa. Zgadza się z wynikiem p lub q.
+
+40
+00:05:17.998 --> 00:05:27.310
+Podsumowując. Żeby uprościć wyrażenie, zamieniasz implikacje na alternatywy, upraszczasz prawami logicznymi i sprawdzasz wynik tablicą prawdy.
+
+41
+00:05:27.760 --> 00:05:34.240
+A żeby rozpoznać spójnik po tablicy, policz jedynki i zobacz, gdzie stoi jedyne zero albo jedyna jedynka.
+

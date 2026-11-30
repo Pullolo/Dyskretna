@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0. Jak korzystać z notatek i jak zdać kolosa — Matematyka Dyskretna</title>
+<script>try{const t=localStorage.getItem('md-theme'); if(t) document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="stylesheet" href="assets/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="00-wstep">
+<div id="readbar"></div>
+<button id="menu-btn" onclick="document.querySelector('nav.toc').classList.toggle('show')">☰ Spis treści</button>
+<div class="layout">
+<nav class="toc">
+  <div class="brand"><a href="index.html">Matematyka Dyskretna</a></div>
+  <div class="sub">Notatki na 1. kolokwium · 2026-11-30</div>
+  <input id="toc-search" type="search" placeholder="Szukaj w spisie (Enter = na stronie)…" autocomplete="off">
+  <div class="tools">
+    <button id="btn-sol" type="button">Pokaż wszystkie rozwiązania</button>
+    <button id="btn-theme" type="button" title="Przełącz motyw jasny/ciemny">◐</button>
+  </div>
+  <div class="progress-txt" id="progress-txt"></div>
+  <ul id="toc-list"><li class="t1 current open" data-ch="00-wstep"><a href="00-wstep.html">0. Jak korzystać z notatek i jak zdać kolosa</a><ul><li class="t2"><a href="#zakres-kolokwium">Zakres kolokwium</a></li><li class="t2"><a href="#co-bywalo-na-kolokwium">Co bywało na kolokwium</a></li><li class="t2"><a href="#priorytety-nauki">Priorytety nauki</a></li><li class="t2"><a href="#plan-nauki-na-3-5-dni">Plan nauki na 3–5 dni</a></li><li class="t2"><a href="#jak-pisac-rozwiazania-zeby-dostac-punkty">Jak pisać rozwiązania, żeby dostać punkty</a></li><li class="t2"><a href="#strategia-na-samym-kolosie">Strategia na samym kolosie</a></li><li class="t2"><a href="#jak-zbudowane-sa-te-notatki">Jak zbudowane są te notatki</a></li></ul></li><li class="t1" data-ch="01-logika"><a href="01-logika.html">1. Elementy logiki</a><ul><li class="t2"><a href="01-logika.html#zdanie-i-funkcja-zdaniowa">Zdanie i funkcja zdaniowa</a></li><li class="t2"><a href="01-logika.html#spojniki-logiczne">Spójniki logiczne</a></li><li class="t2"><a href="01-logika.html#xor-nand-i-nor">XOR, NAND i NOR</a></li><li class="t2"><a href="01-logika.html#wszystkie-16-spojnikow-dwuargumentowych">Wszystkie 16 spójników dwuargumentowych</a></li><li class="t2"><a href="01-logika.html#jak-rozpoznac-spojnik-po-kolumnie-tablicy-prawdy">Jak rozpoznać spójnik po kolumnie tablicy prawdy</a></li><li class="t2"><a href="01-logika.html#tablica-prawdy-wyrazenia-zlozonego">Tablica prawdy wyrażenia złożonego</a></li><li class="t2"><a href="01-logika.html#tautologia-i-kontrtautologia">Tautologia i kontrtautologia</a></li><li class="t2"><a href="01-logika.html#prawa-logiczne">Prawa logiczne</a></li><li class="t2"><a href="01-logika.html#jak-uproscic-wyrazenie-logiczne-przepis-krok-po-kroku">Jak uprościć wyrażenie logiczne — przepis krok po kroku</a></li><li class="t2"><a href="01-logika.html#przyklady-rozwiazane">Przykłady rozwiązane</a></li><li class="t2"><a href="01-logika.html#spojniki-tylko-przez-nand-albo-tylko-przez-nor">Spójniki tylko przez NAND albo tylko przez NOR</a></li><li class="t2"><a href="01-logika.html#kwantyfikatory">Kwantyfikatory</a></li><li class="t2"><a href="01-logika.html#formalizacja-zdan-zapis-symbolami">Formalizacja zdań (zapis symbolami)</a></li><li class="t2"><a href="01-logika.html#typowe-bledy-i-pulapki">Typowe błędy i pułapki</a></li><li class="t2"><a href="01-logika.html#sciaga">Ściąga</a></li><li class="t2"><a href="01-logika.html#zadania-do-samodzielnego-rozwiazania">Zadania do samodzielnego rozwiązania</a></li></ul></li><li class="t1" data-ch="02-zbiory"><a href="02-zbiory.html">2. Teoria mnogości (zbiory)</a><ul><li class="t2"><a href="02-zbiory.html#2-1-zbior-i-nalezenie-do-zbioru">2.1. Zbiór i należenie do zbioru</a></li><li class="t2"><a href="02-zbiory.html#2-2-zawieranie-podzbior-i-rownosc-zbiorow">2.2. Zawieranie (podzbiór) i równość zbiorów</a></li><li class="t2"><a href="02-zbiory.html#2-3-dzialania-na-zbiorach">2.3. Działania na zbiorach</a></li><li class="t2"><a href="02-zbiory.html#2-4-zbiory-a-logika-jeden-slownik">2.4. Zbiory a logika — jeden słownik</a></li><li class="t2"><a href="02-zbiory.html#2-5-prawa-algebry-zbiorow">2.5. Prawa algebry zbiorów</a></li><li class="t2"><a href="02-zbiory.html#2-6-zbior-potegowy">2.6. Zbiór potęgowy</a></li><li class="t2"><a href="02-zbiory.html#2-7-iloczyn-kartezjanski">2.7. Iloczyn kartezjański</a></li><li class="t2"><a href="02-zbiory.html#2-8-moc-zbioru">2.8. Moc zbioru</a></li><li class="t2"><a href="02-zbiory.html#2-9-przedzialy-liczbowe">2.9. Przedziały liczbowe</a></li><li class="t2"><a href="02-zbiory.html#2-10-przepisy-krok-po-kroku">2.10. Przepisy krok po kroku</a></li><li class="t2"><a href="02-zbiory.html#2-11-przyklady-rozwiazane">2.11. Przykłady rozwiązane</a></li><li class="t2"><a href="02-zbiory.html#2-12-typowe-bledy-i-pulapki">2.12. Typowe błędy i pułapki</a></li><li class="t2"><a href="02-zbiory.html#2-13-sciaga">2.13. Ściąga</a></li><li class="t2"><a href="02-zbiory.html#2-14-zadania-do-samodzielnego-rozwiazania">2.14. Zadania do samodzielnego rozwiązania</a></li></ul></li><li class="t1" data-ch="03-relacje"><a href="03-relacje.html">3. Relacje</a><ul><li class="t2"><a href="03-relacje.html#para-uporzadkowana-i-iloczyn-kartezjanski">Para uporządkowana i iloczyn kartezjański</a></li><li class="t2"><a href="03-relacje.html#co-to-jest-relacja">Co to jest relacja</a></li><li class="t2"><a href="03-relacje.html#jak-zadac-relacje">Jak zadać relację</a></li><li class="t2"><a href="03-relacje.html#trzy-sposoby-zapisu-relacji-lista-macierz-graf">Trzy sposoby zapisu relacji: lista, macierz, graf</a></li><li class="t2"><a href="03-relacje.html#wlasnosci-relacji-typy-relacji">Własności relacji (typy relacji)</a></li><li class="t2"><a href="03-relacje.html#dodatkowo-porzadki-i-relacja-odwrotna-poza-slajdami">Dodatkowo: porządki i relacja odwrotna (poza slajdami)</a></li><li class="t2"><a href="03-relacje.html#przepis-1-jak-sprawdzic-jakie-wlasnosci-ma-relacja">Przepis 1: jak sprawdzić, jakie własności ma relacja</a></li><li class="t2"><a href="03-relacje.html#przepis-2-jak-skonstruowac-relacje-o-zadanych-wlasnosciach">Przepis 2: jak skonstruować relację o zadanych własnościach</a></li><li class="t2"><a href="03-relacje.html#przyklady-rozwiazane">Przykłady rozwiązane</a></li><li class="t2"><a href="03-relacje.html#typowe-bledy-i-pulapki">Typowe błędy i pułapki</a></li><li class="t2"><a href="03-relacje.html#sciaga">Ściąga</a></li><li class="t2"><a href="03-relacje.html#zadania-do-samodzielnego-rozwiazania">Zadania do samodzielnego rozwiązania</a></li></ul></li><li class="t1" data-ch="04-funkcje"><a href="04-funkcje.html">4. Funkcje i asymptotyka</a><ul><li class="t2"><a href="04-funkcje.html#4-1-krotkie-przypomnienie-relacja">4.1. Krótkie przypomnienie: relacja</a></li><li class="t2"><a href="04-funkcje.html#4-2-funkcja-jako-szczegolna-relacja">4.2. Funkcja jako szczególna relacja</a></li><li class="t2"><a href="04-funkcje.html#4-3-dziedzina-przeciwdziedzina-zbior-wartosci-obraz-przeciwobraz">4.3. Dziedzina, przeciwdziedzina, zbiór wartości, obraz, przeciwobraz</a></li><li class="t2"><a href="04-funkcje.html#4-4-iniekcja-funkcja-roznowartosciowa">4.4. Iniekcja (funkcja różnowartościowa)</a></li><li class="t2"><a href="04-funkcje.html#4-5-surjekcja-funkcja-na">4.5. Surjekcja (funkcja „na”)</a></li><li class="t2"><a href="04-funkcje.html#4-6-bijekcja-funkcja-wzajemnie-jednoznaczna">4.6. Bijekcja (funkcja wzajemnie jednoznaczna)</a></li><li class="t2"><a href="04-funkcje.html#4-7-zlozenie-funkcji">4.7. Złożenie funkcji</a></li><li class="t2"><a href="04-funkcje.html#4-8-funkcja-odwrotna">4.8. Funkcja odwrotna</a></li><li class="t2"><a href="04-funkcje.html#4-9-funkcje-podloga-i-sufit">4.9. Funkcje podłoga i sufit</a></li><li class="t2"><a href="04-funkcje.html#4-10-przepisy-funkcje">4.10. Przepisy — funkcje</a></li><li class="t2"><a href="04-funkcje.html#4-11-asymptotyka-po-co-to">4.11. Asymptotyka — po co to?</a></li><li class="t2"><a href="04-funkcje.html#4-12-notacja-m-omikron-asymptotyczna-granica-gorna">4.12. Notacja O (omikron) — asymptotyczna granica górna</a></li><li class="t2"><a href="04-funkcje.html#4-13-notacja-m-omega-asymptotyczna-granica-dolna">4.13. Notacja Ω (omega) — asymptotyczna granica dolna</a></li><li class="t2"><a href="04-funkcje.html#4-14-notacja-m-theta-asymptotyczna-granica-obustronna">4.14. Notacja Θ (theta) — asymptotyczna granica obustronna</a></li><li class="t2"><a href="04-funkcje.html#4-15-hierarchia-tempa-wzrostu">4.15. Hierarchia tempa wzrostu</a></li><li class="t2"><a href="04-funkcje.html#4-16-reguly-upraszczania">4.16. Reguły upraszczania</a></li><li class="t2"><a href="04-funkcje.html#4-17-przepisy-asymptotyka">4.17. Przepisy — asymptotyka</a></li><li class="t2"><a href="04-funkcje.html#4-18-przyklady-rozwiazane">4.18. Przykłady rozwiązane</a></li><li class="t2"><a href="04-funkcje.html#4-19-typowe-bledy-i-pulapki">4.19. Typowe błędy i pułapki</a></li><li class="t2"><a href="04-funkcje.html#4-20-sciaga">4.20. Ściąga</a></li><li class="t2"><a href="04-funkcje.html#4-21-zadania-do-samodzielnego-rozwiazania">4.21. Zadania do samodzielnego rozwiązania</a></li></ul></li><li class="t1" data-ch="05-indukcja"><a href="05-indukcja.html">5. Indukcja matematyczna</a><ul><li class="t2"><a href="05-indukcja.html#5-1-intuicja-kostki-domina">5.1. Intuicja: kostki domina</a></li><li class="t2"><a href="05-indukcja.html#5-2-narzedzia-ktorych-bedziemy-potrzebowac">5.2. Narzędzia, których będziemy potrzebować</a></li><li class="t2"><a href="05-indukcja.html#5-3-zasada-indukcji-matematycznej">5.3. Zasada indukcji matematycznej</a></li><li class="t2"><a href="05-indukcja.html#5-4-szablon-dowodu-do-przepisania-na-kolosie">5.4. SZABLON DOWODU — do przepisania na kolosie</a></li><li class="t2"><a href="05-indukcja.html#5-5-przepis-rownosc-z-suma-m-lub-iloczynem-m">5.5. Przepis: równość z sumą Σ lub iloczynem Π</a></li><li class="t2"><a href="05-indukcja.html#5-6-przepis-podzielnosc-m">5.6. Przepis: podzielność „d∣w(n)”</a></li><li class="t2"><a href="05-indukcja.html#5-7-przepis-nierownosc-od-pewnego-m">5.7. Przepis: nierówność od pewnego n0​</a></li><li class="t2"><a href="05-indukcja.html#5-8-przyklady-rozwiazane">5.8. Przykłady rozwiązane</a></li><li class="t2"><a href="05-indukcja.html#5-9-indukcja-od-m">5.9. Indukcja od n0​=1</a></li><li class="t2"><a href="05-indukcja.html#5-10-indukcja-silna-i-gleboka-ze-slajdu-typy-indukcji-matematycznej">5.10. Indukcja silna i głęboka (ze slajdu „Typy indukcji matematycznej”)</a></li><li class="t2"><a href="05-indukcja.html#5-11-typowe-bledy-i-pulapki">5.11. Typowe błędy i pułapki</a></li><li class="t2"><a href="05-indukcja.html#5-12-sciaga">5.12. Ściąga</a></li><li class="t2"><a href="05-indukcja.html#5-13-zadania-do-samodzielnego-rozwiazania">5.13. Zadania do samodzielnego rozwiązania</a></li></ul></li><li class="t1" data-ch="06-rekurencja"><a href="06-rekurencja.html">6. Rekurencja</a><ul><li class="t2"><a href="06-rekurencja.html#6-1-co-to-jest-rekurencja">6.1. Co to jest rekurencja?</a></li><li class="t2"><a href="06-rekurencja.html#6-2-ciagi-zdefiniowane-rekurencyjnie">6.2. Ciągi zdefiniowane rekurencyjnie</a></li><li class="t2"><a href="06-rekurencja.html#6-3-typy-zaleznosci-rekurencyjnych">6.3. Typy zależności rekurencyjnych</a></li><li class="t2"><a href="06-rekurencja.html#6-4-wzor-jawny-zgadnij-i-udowodnij-indukcyjnie">6.4. Wzór jawny: zgadnij i udowodnij indukcyjnie</a></li><li class="t2"><a href="06-rekurencja.html#6-5-rekurencyjna-definicja-zbioru">6.5. Rekurencyjna definicja zbioru</a></li><li class="t2"><a href="06-rekurencja.html#6-6-metoda-rownania-charakterystycznego">6.6. Metoda równania charakterystycznego</a></li><li class="t2"><a href="06-rekurencja.html#6-7-dolna-silnia-nieporzadki">6.7. Dolna silnia (nieporządki)</a></li><li class="t2"><a href="06-rekurencja.html#6-8-przyklady-rozwiazane-w-stylu-kolokwium">6.8. Przykłady rozwiązane (w stylu kolokwium)</a></li><li class="t2"><a href="06-rekurencja.html#6-9-typowe-bledy-i-pulapki">6.9. Typowe błędy i pułapki</a></li><li class="t2"><a href="06-rekurencja.html#6-10-sciaga">6.10. Ściąga</a></li><li class="t2"><a href="06-rekurencja.html#6-11-zadania-do-samodzielnego-rozwiazania">6.11. Zadania do samodzielnego rozwiązania</a></li></ul></li><li class="t1" data-ch="07-liczby-calkowite"><a href="07-liczby-calkowite.html">7. Własności liczb całkowitych</a><ul><li class="t2"><a href="07-liczby-calkowite.html#7-1-podzielnosc">7.1. Podzielność</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-2-dzielenie-z-reszta-algorytm-dzielenia">7.2. Dzielenie z resztą (algorytm dzielenia)</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-3-dowodzenie-podzielnosci">7.3. Dowodzenie podzielności</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-4-systemy-liczbowe-dwojkowy-osemkowy-szesnastkowy">7.4. Systemy liczbowe: dwójkowy, ósemkowy, szesnastkowy</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-5-najwiekszy-wspolny-dzielnik-i-algorytm-euklidesa">7.5. Największy wspólny dzielnik i algorytm Euklidesa</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-6-najmniejsza-wspolna-wielokrotnosc-nww">7.6. Najmniejsza wspólna wielokrotność (NWW)</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-7-liczby-pierwsze-i-zasadnicze-twierdzenie-arytmetyki">7.7. Liczby pierwsze i Zasadnicze Twierdzenie Arytmetyki</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-8-liczby-wzglednie-pierwsze">7.8. Liczby względnie pierwsze</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-9-rownania-diofantyczne">7.9. Równania diofantyczne</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-10-wydawanie-reszty-algorytm-zachlanny">7.10. Wydawanie reszty — algorytm zachłanny</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-11-dodatek-poza-slajdami-arytmetyka-modulo-i-reszta-z-duzej-potegi">7.11. Dodatek (poza slajdami): arytmetyka modulo i reszta z dużej potęgi</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-12-przepisy-krok-po-kroku">7.12. Przepisy krok po kroku</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-13-przyklady-rozwiazane-w-stylu-kolokwium">7.13. Przykłady rozwiązane (w stylu kolokwium)</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-14-typowe-bledy-i-pulapki">7.14. Typowe błędy i pułapki</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-15-sciaga">7.15. Ściąga</a></li><li class="t2"><a href="07-liczby-calkowite.html#7-16-zadania-do-samodzielnego-rozwiazania">7.16. Zadania do samodzielnego rozwiązania</a></li></ul></li><li class="t1" data-ch="08-kombinatoryka"><a href="08-kombinatoryka.html">8. Kombinatoryka (podstawowe obiekty kombinatoryczne)</a><ul><li class="t2"><a href="08-kombinatoryka.html#8-1-podstawowe-pojecia">8.1. Podstawowe pojęcia</a></li><li class="t2"><a href="08-kombinatoryka.html#8-2-prawo-sumy">8.2. Prawo sumy</a></li><li class="t2"><a href="08-kombinatoryka.html#8-3-prawo-iloczynu-metoda-pudelek">8.3. Prawo iloczynu (metoda „pudełek”)</a></li><li class="t2"><a href="08-kombinatoryka.html#8-4-zasada-dopelnienia-co-najmniej-jeden">8.4. Zasada dopełnienia („co najmniej jeden”)</a></li><li class="t2"><a href="08-kombinatoryka.html#8-5-zasada-wlaczen-i-wylaczen">8.5. Zasada włączeń i wyłączeń</a></li><li class="t2"><a href="08-kombinatoryka.html#8-6-zasada-szufladkowa-dirichleta">8.6. Zasada szufladkowa Dirichleta</a></li><li class="t2"><a href="08-kombinatoryka.html#8-7-szesc-obiektow-kombinatorycznych">8.7. Sześć obiektów kombinatorycznych</a></li><li class="t2"><a href="08-kombinatoryka.html#8-8-algorytm-wyboru-wzoru-pytania-kontrolne">8.8. Algorytm wyboru wzoru (pytania kontrolne)</a></li><li class="t2"><a href="08-kombinatoryka.html#8-9-wspolczynnik-dwumianowy-i-trojkat-pascala">8.9. Współczynnik dwumianowy i trójkąt Pascala</a></li><li class="t2"><a href="08-kombinatoryka.html#8-10-metoda-kulek-i-przegrodek-m-i-rownania">8.10. Metoda „kulek i przegródek” (C i równania)</a></li><li class="t2"><a href="08-kombinatoryka.html#8-11-dzielenie-na-grupy">8.11. Dzielenie na grupy</a></li><li class="t2"><a href="08-kombinatoryka.html#8-12-stol-okragly">8.12. Stół okrągły</a></li><li class="t2"><a href="08-kombinatoryka.html#8-13-karty">8.13. Karty</a></li><li class="t2"><a href="08-kombinatoryka.html#8-14-przepisy-krok-po-kroku-podsumowanie">8.14. Przepisy krok po kroku — podsumowanie</a></li><li class="t2"><a href="08-kombinatoryka.html#8-15-przyklady-rozwiazane-wszystkie-zadania-ze-slajdow">8.15. Przykłady rozwiązane — wszystkie zadania ze slajdów</a></li><li class="t2"><a href="08-kombinatoryka.html#8-16-typowe-bledy-pulapki">8.16. Typowe błędy / pułapki</a></li><li class="t2"><a href="08-kombinatoryka.html#8-17-sciaga">8.17. Ściąga</a></li><li class="t2"><a href="08-kombinatoryka.html#8-18-zadania-do-samodzielnego-rozwiazania">8.18. Zadania do samodzielnego rozwiązania</a></li><li class="t2"><a href="08-kombinatoryka.html#dodatek-poza-slajdami-pojawilo-sie-na-kolokwium-poprawkowym">Dodatek (poza slajdami — pojawiło się na kolokwium poprawkowym)</a></li></ul></li><li class="t1" data-ch="99-arkusz-probny"><a href="99-arkusz-probny.html">9. Arkusze próbne z pełnymi rozwiązaniami</a><ul><li class="t2"><a href="99-arkusz-probny.html#arkusz-a-kolokwium-poprawkowe-z-zeszlego-roku">Arkusz A — kolokwium poprawkowe z zeszłego roku</a></li><li class="t2"><a href="99-arkusz-probny.html#arkusz-b">Arkusz B</a></li><li class="t2"><a href="99-arkusz-probny.html#arkusz-c">Arkusz C</a></li><li class="t2"><a href="99-arkusz-probny.html#klucz-odpowiedzi">Klucz odpowiedzi</a></li></ul></li></ul>
+</nav>
+<main>
+<section class="chapter" id="ch-00-wstep">
+<h1 id="0-jak-korzystac-z-notatek-i-jak-zdac-kolosa" tabindex="-1">0. Jak korzystać z notatek i jak zdać kolosa</h1>
+<p>Ten rozdział to instrukcja obsługi. Mówi, <strong>czego uczyć się najpierw</strong>, ile czasu na co poświęcić,
+jak zapisywać rozwiązania, żeby prowadzący dał punkty, i jak rozegrać sam kolokwium z notatkami obok.
+Przeczytaj go raz na początku (10 minut) i jeszcze raz dzień przed kolosem.</p>
+<h2 id="zakres-kolokwium" tabindex="-1">Zakres kolokwium</h2>
+<p>Na 1. kolokwium obowiązuje osiem tematów. Każdy ma w tych notatkach własny rozdział.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Temat</th>
+<th>Co trzeba umieć na kolosie</th>
+<th>Waga</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Podstawowe obiekty kombinatoryczne</td>
+<td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0701em;vertical-align:-0.25em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8201em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0701em;vertical-align:-0.25em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8201em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1667em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8201em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8201em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1667em;"><span class="mord">ˉ</span></span></span></span></span></span></span></span></span></span>, prawo sumy i iloczynu, zasada włączeń i wyłączeń, zasada szufladkowa Dirichleta, proste prawdopodobieństwo</td>
+<td>★★★★★</td>
+</tr>
+<tr>
+<td>Indukcja matematyczna</td>
+<td>dowód wzoru na sumę/iloczyn (3 kroki: założenie, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>, krok <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>)</td>
+<td>★★★★</td>
+</tr>
+<tr>
+<td>Elementy logiki</td>
+<td>upraszczanie wyrażeń prawami logiki, rozpoznawanie spójnika z tablicy prawdy</td>
+<td>★★★★</td>
+</tr>
+<tr>
+<td>Relacje</td>
+<td>sprawdzanie własności (zwrotna, symetryczna, przechodnia, antysymetryczna, spójna, przeciwzwrotna), budowanie relacji o zadanych własnościach</td>
+<td>★★★</td>
+</tr>
+<tr>
+<td>Teoria mnogości</td>
+<td>upraszczanie wyrażeń na zbiorach (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5556em;"></span><span class="mord">∪</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5556em;"></span><span class="mord">∩</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∖</span></span></span></span>, dopełnienie <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8833em;"></span><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">A</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span>)</td>
+<td>★★</td>
+</tr>
+<tr>
+<td>Funkcje i asymptotyka</td>
+<td>iniekcja/suriekcja, złożenie <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∘</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span></span></span></span>, notacje <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">Ω</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">Θ</span></span></span></span> i wyznaczanie <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td>★★</td>
+</tr>
+<tr>
+<td>Rekurencja</td>
+<td>rozpoznanie typu i rzędu, równanie charakterystyczne</td>
+<td>★★</td>
+</tr>
+<tr>
+<td>Własności liczb całkowitych</td>
+<td>podzielność, dzielenie z resztą, NWD (algorytm Euklidesa), NWW, systemy liczbowe, równania diofantyczne</td>
+<td>★★</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="co-bywalo-na-kolokwium" tabindex="-1">Co bywało na kolokwium</h2>
+<p>Z relacji osób, które pisały kolokwium w poprzednich latach:</p>
+<ul>
+<li><strong>indukcja</strong> — była w obu grupach;</li>
+<li><strong>„uprość wyrażenie logiczne do najprostszej postaci”</strong>;</li>
+<li><strong>3–4 zadania z kombinatoryki</strong> — prowadzący dawał za nie najwięcej punktów;</li>
+<li><strong>typy relacji</strong> (przechodnia, symetryczna itd.);</li>
+<li><strong>tablica prawdy z <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span></span></span></strong> — trzeba nazwać spójnik (implikacja, alternatywa, …).</li>
+</ul>
+<blockquote class="callout c-exam"><p><strong>Na kolosie.</strong> Starsi koledzy zgodnie mówią, że 1. kolos jest <strong>łatwiejszy</strong> od drugiego. Dobra ocena
+teraz to spory zapas na później — warto przyłożyć się właśnie do niego.</p>
+</blockquote>
+<p>Mamy też zdjęcie <strong>arkusza poprawkowego z zeszłego roku</strong> (12 zadań, razem 29 pkt). Zadania 1–9 są
+z naszego zakresu i <strong>całe rozwiązujemy w rozdziale 9 (Arkusz A)</strong>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Nr</th>
+<th>Treść w skrócie</th>
+<th>Temat</th>
+<th>Pkt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>uprość <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord">¬</span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">¬</span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mclose">)</span></span></span></span></td>
+<td>logika</td>
+<td>4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>uprość <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∖</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td>zbiory</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>relacja przeciwzwrotna, antysymetryczna i przechodnia</td>
+<td>relacje</td>
+<td>2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>indukcyjnie: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.104em;vertical-align:-0.2997em;"></span><span class="mop"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∏</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8043em;"><span style="top:-2.4003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2997em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6644em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">n</span><span class="mclose">!</span></span></span></span></td>
+<td>indukcja</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>DNA (A, C, G, T) — minimalna długość kodu</td>
+<td>kombinatoryka</td>
+<td>3</td>
+</tr>
+<tr>
+<td>6</td>
+<td>prawdopodobieństwo delegacji osób różnej płci</td>
+<td>kombinatoryka</td>
+<td>3</td>
+</tr>
+<tr>
+<td>7</td>
+<td>ile liczb <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1000</span></span></span></span> dzieli się przez 2, 3 lub 5</td>
+<td>kombinatoryka</td>
+<td>2</td>
+</tr>
+<tr>
+<td>8</td>
+<td>zasada Dirichleta: różnica podzielna przez <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></td>
+<td>kombinatoryka</td>
+<td>3</td>
+</tr>
+<tr>
+<td>9</td>
+<td>liczby Stirlinga I i II rodzaju — które większe</td>
+<td>kombinatoryka</td>
+<td>2</td>
+</tr>
+<tr>
+<td>10–12</td>
+<td>grafy</td>
+<td>poza zakresem 1. kolosa</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Skala ocen z tego arkusza (na 29 pkt): <strong>2,0</strong> poniżej 14 · <strong>3,0</strong> od 14 · <strong>3,5</strong> od 17 · <strong>4,0</strong> od 20 ·
+<strong>4,5</strong> od 23 · <strong>5,0</strong> od 26. Na 3,0 wystarczy więc ok. <strong>48%</strong> punktów, na 4,0 ok. <strong>69%</strong>.</p>
+<p>Wniosek: <strong>połowa punktów to kombinatoryka</strong>, a resztę dają krótkie, „mechaniczne” zadania
+(uprość, sprawdź własności, udowodnij indukcyjnie). Na każde z nich jest przepis krok po kroku.</p>
+<h2 id="priorytety-nauki" tabindex="-1">Priorytety nauki</h2>
+<p>Ucz się w tej kolejności. Jeśli zabraknie czasu, tniesz od końca listy.</p>
+<ol>
+<li><strong>Kombinatoryka</strong> — najwięcej punktów. Tabela „permutacje / wariacje / kombinacje, bez powtórzeń /
+z powtórzeniami” musi siedzieć w głowie. Do tego włączenia–wyłączenia i Dirichlet.</li>
+<li><strong>Indukcja</strong> — zawsze ten sam schemat w 3 krokach. Pewne 4 punkty, jeśli przećwiczysz 4–5 dowodów.</li>
+<li><strong>Logika</strong> — prawa (implikacji, de Morgana, rozdzielności, …) i 16 spójników z tablic prawdy.</li>
+<li><strong>Relacje</strong> — 6 własności i sprawdzanie ich na macierzy relacji.</li>
+<li><strong>Reszta</strong> — zbiory (prawie to samo co logika!), asymptotyka, rekurencja, liczby całkowite.</li>
+</ol>
+<blockquote class="callout c-int"><p><strong>Intuicja.</strong> Upraszczanie wyrażeń na zbiorach to <strong>ta sama gra co w logice</strong>: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5556em;"></span><span class="mord">∪</span></span></span></span> zachowuje się
+jak <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5556em;"></span><span class="mord">∨</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5556em;"></span><span class="mord">∩</span></span></span></span> jak <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5556em;"></span><span class="mord">∧</span></span></span></span>, dopełnienie <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8833em;"></span><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">A</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span> jak <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord">¬</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span></span></span></span> jak <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span>, a <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">∅</span></span></span></span> jak <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span>.
+Ucząc się logiki, „za darmo” uczysz się połowy teorii mnogości.</p>
+</blockquote>
+<h2 id="plan-nauki-na-3-5-dni" tabindex="-1">Plan nauki na 3–5 dni</h2>
+<p>Wersja 5-dniowa (ok. 3–4 godziny dziennie). Każdy dzień: czytasz rozdział → oglądasz animację →
+<strong>sam</strong> rozwiązujesz przykłady, zanim zajrzysz do rozwiązania → zadania z końca rozdziału.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Dzień</th>
+<th>Co robisz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Logika (cały rozdział) + Teoria mnogości</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Kombinatoryka, część 1: prawa sumy i iloczynu, tabela obiektów, dużo prostych zadań</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kombinatoryka, część 2: włączenia–wyłączenia, Dirichlet, prawdopodobieństwo + Indukcja</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Relacje + Funkcje i asymptotyka + Rekurencja + Liczby całkowite</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Arkusze próbne A, B, C z rozdziału 9 „na czas”, poprawa błędów, ułożenie zakładek w notatkach</td>
+</tr>
+</tbody>
+</table></div>
+<p>Wersja 3-dniowa: dzień 1 = logika + zbiory + relacje; dzień 2 = kombinatoryka + indukcja;
+dzień 3 = przegląd pozostałych tematów (tylko ściągi i przykłady rozwiązane) + jeden arkusz próbny.</p>
+<blockquote class="callout c-warn"><p><strong>Uwaga!</strong> Czytanie rozwiązań to nie nauka. Dopiero gdy <strong>sam</strong> zapiszesz rozwiązanie na kartce,
+wiesz, czy umiesz. Rozwiązania w <code>Rozwiązanie</code> są schowane właśnie po to, żeby najpierw spróbować.</p>
+</blockquote>
+<h2 id="jak-pisac-rozwiazania-zeby-dostac-punkty" tabindex="-1">Jak pisać rozwiązania, żeby dostać punkty</h2>
+<p>Prowadzący ocenia <strong>tok rozumowania</strong>, nie tylko wynik. Sam wynik bez uzasadnienia często daje 0 pkt,
+a dobry tok z błędem rachunkowym — większość punktów.</p>
+<ol>
+<li><strong>Nazwij, co robisz.</strong> W kombinatoryce: „kolejność ma znaczenie, elementy się nie powtarzają →
+wariacje bez powtórzeń”. W logice: nazwa prawa przy każdym przekształceniu.</li>
+<li><strong>Wzór → podstawienie → wynik.</strong> Najpierw ogólny wzór, potem liczby, potem wynik.</li>
+<li><strong>Jedno przekształcenie na linijkę</strong> (logika, zbiory) i obok nazwa prawa — dokładnie tak, jak
+na slajdach prowadzącego.</li>
+<li><strong>Indukcja zawsze w 3 punktach:</strong> 1. Założenie (co dowodzimy), 2. Dowód dla <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>,
+3. Dowód kroku indukcyjnego — z wyraźnie zaznaczonym miejscem, gdzie użyłeś założenia.</li>
+<li><strong>Relacje:</strong> przy każdej własności ✓ albo ✗, a przy ✗ <strong>konkretny kontrprzykład</strong> (para).</li>
+<li><strong>Na końcu odpowiedź słowami</strong> („Odp.: jest 733 takich liczb.”).</li>
+</ol>
+<blockquote class="callout c-ex"><p><strong>Przykład.</strong> „Ile jest 3-literowych skrótów z 26 liter?”
+Kolejność ma znaczenie, litery mogą się powtarzać → wariacje z powtórzeniami.
+Wzór: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0701em;vertical-align:-0.25em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8201em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span></span></span></span></span></span></span></span>. Podstawienie: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">26</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span>. Wynik: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0701em;vertical-align:-0.25em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8201em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord">26</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">2</span><span class="mord"><span class="mord">6</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">17</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">576</span></span></span></span>.
+Odp.: 17 576 skrótów.</p>
+</blockquote>
+<p>Prawa logiki nazywaj tak jak prowadzący: <em>prawo implikacji</em> (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6582em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≡</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.75em;vertical-align:-0.1944em;"></span><span class="mord">¬</span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∨</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span></span></span>),
+<em>prawo de Morgana</em>, <em>prawo podwójnego zaprzeczenia</em>, <em>prawo rozdzielności</em>, <em>prawo przemienności</em>,
+<em>prawo łączności</em>, <em>prawo odwrotności</em> (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.75em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∨</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6582em;vertical-align:-0.1944em;"></span><span class="mord">¬</span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≡</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span>), <em>prawo sprzeczności</em>
+(<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.75em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∧</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6582em;vertical-align:-0.1944em;"></span><span class="mord">¬</span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≡</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span>), <em>prawo identyczności</em> (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.75em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∧</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≡</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.75em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∨</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≡</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>),
+<em>prawo idempotentności</em> (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.75em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∧</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6582em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≡</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>).</p>
+<h2 id="strategia-na-samym-kolosie" tabindex="-1">Strategia na samym kolosie</h2>
+<p><strong>Przed kolosem — przygotuj notatki do szybkiego szukania:</strong></p>
+<ul>
+<li>Wydrukuj (albo otwórz) notatki i oklej <strong>zakładkami</strong> te miejsca:
+<ol>
+<li>ściąga z kombinatoryki — tabela obiektów kombinatorycznych i wzory;</li>
+<li>tabela 16 spójników (tablice prawdy) i lista praw logiki;</li>
+<li>lista praw algebry zbiorów;</li>
+<li>definicje 6 własności relacji + jak je widać na macierzy;</li>
+<li>schemat indukcji + jeden pełny przykład;</li>
+<li>równanie charakterystyczne (dwa przypadki: różne pierwiastki / pierwiastek podwójny);</li>
+<li>algorytm Euklidesa i zamiana systemów liczbowych;</li>
+<li>definicje <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">Ω</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">Θ</span></span></span></span>.</li>
+</ol>
+</li>
+<li>Każdy rozdział kończy się sekcją <strong>Ściąga</strong> — to są najlepsze miejsca na zakładki.</li>
+</ul>
+<p><strong>W trakcie kolosu:</strong></p>
+<ol>
+<li><strong>Przejrzyj cały arkusz (2 minuty)</strong> i zaznacz zadania, które „od razu widzisz”.</li>
+<li><strong>Najpierw pewniaki:</strong> tablica prawdy, uproszczenie wyrażenia, własności relacji, indukcja.
+Te zadania są mechaniczne i szybkie.</li>
+<li><strong>Potem kombinatoryka</strong> — dużo punktów, ale wymaga myślenia. Przy każdym zadaniu zadaj sobie
+trzy pytania: <em>Czy kolejność ma znaczenie? Czy elementy mogą się powtarzać? Czy biorę wszystkie
+elementy, czy tylko <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span>?</em> — odpowiedzi wskazują wzór.</li>
+<li><strong>Nie utknij.</strong> Jeśli po 5 minutach nie wiesz, co dalej — zapisz to, co masz (wzór, ideę),
+i idź dalej. Częściowe rozwiązanie też daje punkty.</li>
+<li><strong>Sprawdzaj na małych liczbach.</strong> Wzór z indukcji sprawdź dla <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> lub <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span>. Wynik
+kombinatoryczny — na mniejszym przypadku, który da się wypisać ręcznie. Uproszczone wyrażenie
+logiczne — podstaw jeden-dwa zestawy wartości <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span></span></span>.</li>
+<li><strong>Notatki to pomoc, nie podręcznik.</strong> Na kolosie nie ma czasu, żeby uczyć się z nich od zera —
+masz w nich <strong>znaleźć wzór lub podobny przykład w 30 sekund</strong>. Dlatego zakładki.</li>
+</ol>
+<h2 id="jak-zbudowane-sa-te-notatki" tabindex="-1">Jak zbudowane są te notatki</h2>
+<p>Każdy rozdział tematyczny ma tę samą budowę: krótki wstęp → teoria (definicja, intuicja, zapis
+formalny, przykład) → przepisy „jak rozwiązać zadanie typu X” → przykłady rozwiązane → typowe błędy →
+<strong>ściąga</strong> → zadania do samodzielnego rozwiązania z ukrytymi rozwiązaniami. Przy większości rozdziałów
+jest krótka animacja z lektorem, która pokazuje ideę i jedno pełne zadanie w stylu kolokwium.</p>
+<p>Kolorowe ramki: <strong>Definicja</strong> (co to jest), <strong>Intuicja</strong> (jak o tym myśleć), <strong>Wzór</strong>,
+<strong>Przykład</strong>, <strong>Uwaga!</strong> (pułapka), <strong>Na kolosie</strong> (jak to wygląda w praktyce).</p>
+<p>Rozdział 9 zawiera trzy pełne arkusze próbne: A (prawdziwy arkusz poprawkowy) oraz B i C (nowe,
+w tym samym stylu). Zrób je na końcu nauki, z zegarkiem, a potem porównaj z rozwiązaniami.</p>
+
+</section>
+<nav class="pager"><a class="prev" href="index.html"><small>←</small>Strona główna</a><a class="next" href="01-logika.html"><small>Następny →</small>1. Elementy logiki</a></nav>
+</main>
+</div>
+<script>window.MD_CHAPTERS=["00-wstep","01-logika","02-zbiory","03-relacje","04-funkcje","05-indukcja","06-rekurencja","07-liczby-calkowite","08-kombinatoryka","99-arkusz-probny"];</script>
+<script src="assets/app.js"></script>
+</body>
+</html>

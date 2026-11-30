@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:09.168
+Relacja to po prostu zbiór par uporządkowanych. Jeśli para iks, igrek należy do relacji, mówimy, że iks jest w relacji z igrekiem.
+
+2
+00:00:09.618 --> 00:00:16.866
+Weźmy zbiór jeden, dwa, trzy i relację złożoną z trzech par: jeden jeden, jeden dwa oraz dwa trzy.
+
+3
+00:00:17.316 --> 00:00:27.324
+Najwygodniej narysować relację jako graf. Każda para to strzałka od pierwszego elementu do drugiego. Para jeden jeden to pętla przy jedynce.
+
+4
+00:00:27.774 --> 00:00:37.830
+To samo zapiszemy w macierzy zer i jedynek. Wiersz to pierwszy element pary, kolumna drugi. Jedynka znaczy: ta para należy do relacji.
+
+5
+00:00:38.280 --> 00:00:47.976
+Przekątna macierzy, od lewego górnego rogu, odpowiada pętlom. Za chwilę zobaczymy, że po grafie i po macierzy od razu widać własności relacji.
+
+6
+00:00:49.126 --> 00:00:53.758
+Relacja jest zwrotna, gdy każdy element jest w relacji sam ze sobą.
+
+7
+00:00:54.208 --> 00:01:03.304
+Na grafie: pętla przy każdym wierzchołku. Po lewej relacja zwrotna. Po prawej nie, bo przy trójce brakuje pętli.
+
+8
+00:01:03.754 --> 00:01:10.498
+W macierzy oznacza to pełną przekątną: same jedynki. Przykład: mniejsze lub równe.
+
+9
+00:01:10.948 --> 00:01:16.252
+Relacja przeciwzwrotna to przeciwieństwo: żaden element nie jest w relacji sam ze sobą.
+
+10
+00:01:16.702 --> 00:01:25.198
+Na grafie nie ma ani jednej pętli, a w macierzy przekątna jest pusta. Po prawej jedna pętla przy dwójce wystarczy, żeby to zepsuć.
+
+11
+00:01:25.648 --> 00:01:33.712
+Uwaga: przeciwzwrotna to coś więcej niż niezwrotna. Relacja z jedną pętlą nie jest ani zwrotna, ani przeciwzwrotna.
+
+12
+00:01:34.562 --> 00:01:41.906
+Relacja jest symetryczna, gdy z tego, że iks jest w relacji z igrekiem, wynika, że igrek jest w relacji z iksem.
+
+13
+00:01:42.356 --> 00:01:49.868
+Na grafie każda strzałka ma strzałkę powrotną. Po prawej jest strzałka z dwójki do trójki, ale nie ma powrotnej.
+
+14
+00:01:50.318 --> 00:01:55.262
+Antysymetryczna oznacza: dwa różne elementy nigdy nie są w relacji w obie strony.
+
+15
+00:01:55.712 --> 00:02:05.120
+Na grafie nie ma żadnej pary strzałek tam i z powrotem. Pętle są dozwolone. Po prawej jedynka i dwójka są połączone w obie strony.
+
+16
+00:02:05.570 --> 00:02:16.514
+Pułapka: antysymetryczna to nie to samo, co niesymetryczna. Relacja może nie być ani symetryczna, ani antysymetryczna, a relacja równości jest jednocześnie jedną i drugą.
+
+17
+00:02:17.364 --> 00:02:24.300
+Relacja jest przechodnia, gdy z iks w relacji z igrekiem i igrek w relacji z zet wynika, że iks jest w relacji z zet.
+
+18
+00:02:24.750 --> 00:02:34.734
+Na grafie: każda droga z dwóch strzałek musi mieć skrót. Jeśli idziemy z jedynki do dwójki i z dwójki do trójki, to musi być też strzałka prosto z jedynki do trójki.
+
+19
+00:02:35.184 --> 00:02:45.384
+Najczęstszy błąd: strzałki tam i z powrotem też tworzą drogę. Droga z jedynki do dwójki i z powrotem wymaga pętli przy jedynce, a druga droga pętli przy dwójce.
+
+20
+00:02:46.234 --> 00:02:51.562
+Relacja jest spójna, gdy każde dwa elementy są w relacji w co najmniej jedną stronę.
+
+21
+00:02:52.012 --> 00:02:59.884
+Na grafie między każdymi dwoma elementami jest co najmniej jedna strzałka. Po prawej jedynka i trójka nie są połączone.
+
+22
+00:03:00.334 --> 00:03:09.886
+Uwaga: u prowadzącego warunek dotyczy także iks równego igrek. Dlatego relacja spójna musi mieć wszystkie pętle, a relacja mniejszości nie jest spójna.
+
+23
+00:03:10.736 --> 00:03:21.776
+Relacja pusta, bez żadnej pary, jest przeciwzwrotna, symetryczna, antysymetryczna i przechodnia. Nie ma w niej pary, która mogłaby złamać którykolwiek warunek.
+
+24
+00:03:22.226 --> 00:03:30.842
+Relacja zwrotna, symetryczna i przechodnia to relacja równoważności. Na przykład: iks i igrek mają tę samą parzystość.
+
+25
+00:03:31.292 --> 00:03:40.724
+Elementy dzielą się wtedy na klasy abstrakcji, czyli grupy, w których każdy jest w relacji z każdym. Tutaj klasy to jeden i trzy oraz dwa i cztery.
+
+26
+00:03:41.174 --> 00:03:47.414
+Tak samo przystawanie modulo trzy dzieli liczby od zera do ośmiu na trzy klasy, według reszty z dzielenia przez trzy.
+
+27
+00:03:48.264 --> 00:04:00.792
+Zadanie z zeszłorocznego kolokwium. Podaj co najmniej pięcioelementowy zbiór par relacji na zbiorze zero, jeden, dwa, trzy, która jest jednocześnie przeciwzwrotna, antysymetryczna i przechodnia.
+
+28
+00:04:01.742 --> 00:04:07.190
+Krok pierwszy. Przeciwzwrotna, więc nie rysujemy żadnej pętli.
+
+29
+00:04:07.640 --> 00:04:22.736
+Krok drugi. Antysymetryczna: między dwiema liczbami najwyżej jedna strzałka. Przyjmujemy prostą regułę: strzałka zawsze od mniejszej liczby do większej. Zaczynamy od łańcucha zero, jeden, dwa, trzy.
+
+30
+00:04:23.186 --> 00:04:33.146
+Krok trzeci. Przechodnia: droga zero, jeden, dwa wymaga skrótu zero dwa, a droga jeden, dwa, trzy wymaga skrótu jeden trzy.
+
+31
+00:04:33.596 --> 00:04:45.740
+Teraz pojawiły się nowe drogi: zero, jeden, trzy oraz zero, dwa, trzy. Obie wymagają skrótu zero trzy. Dodajemy go i każda droga ma już skrót.
+
+32
+00:04:46.190 --> 00:04:54.686
+Wynik to sześć par, czyli więcej niż pięć. To po prostu relacja mniejszości na zbiorze zero, jeden, dwa, trzy.
+
+33
+00:04:55.536 --> 00:05:06.504
+Sprawdzamy w macierzy. Przekątna jest pusta, więc relacja jest przeciwzwrotna. Wszystkie jedynki leżą nad przekątną, więc nigdy nie ma pary tam i z powrotem.
+
+34
+00:05:06.954 --> 00:05:16.986
+A przechodniość wynika z tego, że jeśli iks jest mniejsze od igrek, a igrek od zet, to iks jest mniejsze od zet. Mamy sześć par, czyli co najmniej pięć.
+
+35
+00:05:17.436 --> 00:05:30.972
+Dwa typowe błędy. Po lewej zapomniany skrót zero trzy, więc relacja nie jest przechodnia. Po prawej dodana strzałka pod prąd, z trójki do zera. To psuje antysymetryczność i przechodniość.
+
+36
+00:05:31.422 --> 00:05:36.486
+Równie dobrą odpowiedzią jest relacja większości, czyli wszystkie strzałki odwrócone.
+
+37
+00:05:37.336 --> 00:05:52.144
+Na koniec ściąga. Zwrotna: pętla przy każdym. Przeciwzwrotna: żadnej pętli. Symetryczna: każda strzałka ma powrotną. Antysymetryczna: nigdy tam i z powrotem.
+
+38
+00:05:52.594 --> 00:06:00.154
+Przechodnia: każda droga z dwóch strzałek ma skrót. Spójna: wszystkie pętle i każda para połączona.
+
+39
+00:06:00.604 --> 00:06:10.156
+Zapamiętaj: relacja równoważności to zwrotna, symetryczna i przechodnia, a przeciwzwrotną, antysymetryczną i przechodnią relację zawsze da relacja mniejszości.
+

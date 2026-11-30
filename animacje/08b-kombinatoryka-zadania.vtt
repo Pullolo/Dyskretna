@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.576
+Rozwiążemy cztery typowe zadania z kolokwium. Przy każdym najważniejsze jest rozpoznanie metody.
+
+2
+00:00:07.426 --> 00:00:12.634
+Zadanie pierwsze: ile liczb mniejszych od tysiąca dzieli się przez dwa, trzy lub pięć?
+
+3
+00:00:13.084 --> 00:00:21.964
+Uwaga na zakres. Mniejsze od tysiąca, czyli od jednego do dziewięciuset dziewięćdziesięciu dziewięciu. Sam tysiąc się nie liczy.
+
+4
+00:00:22.414 --> 00:00:33.574
+Oznaczmy przez A liczby podzielne przez dwa, przez B podzielne przez trzy, a przez C podzielne przez pięć. Zbiory się nakładają, na przykład sześć dzieli się i przez dwa, i przez trzy.
+
+5
+00:00:34.424 --> 00:00:49.904
+Używamy zasady włączeń i wyłączeń dla trzech zbiorów. Dodając trzy zbiory, części wspólne liczymy kilka razy, więc odejmujemy przekroje par. Ale wtedy środek, wspólny dla wszystkich trzech, zniknął zupełnie, więc dodajemy go z powrotem.
+
+6
+00:00:50.354 --> 00:01:00.602
+Ile liczb od jednego do N dzieli się przez d? Dokładnie N przez d zaokrąglone w dół. Na przykład przez dwa dzieli się czterysta dziewięćdziesiąt dziewięć liczb.
+
+7
+00:01:01.452 --> 00:01:13.260
+Liczymy pojedyncze zbiory. Przez dwa: czterysta dziewięćdziesiąt dziewięć. Przez trzy: trzysta trzydzieści trzy. Przez pięć: sto dziewięćdziesiąt dziewięć.
+
+8
+00:01:13.710 --> 00:01:28.398
+Teraz pary. Przez sześć: sto sześćdziesiąt sześć. Przez dziesięć: dziewięćdziesiąt dziewięć. Przez piętnaście: sześćdziesiąt sześć. I trójka: przez trzydzieści dzieli się trzydzieści trzy liczby.
+
+9
+00:01:28.848 --> 00:01:37.344
+Wstawiamy do wzoru: dodajemy pojedyncze, odejmujemy pary, dodajemy trójkę. Wynik: siedemset trzydzieści trzy.
+
+10
+00:01:38.194 --> 00:01:46.738
+Zadanie drugie. Ile rozwiązań w liczbach całkowitych nieujemnych ma równanie a plus b plus c plus d plus e równa się jedenaście?
+
+11
+00:01:47.188 --> 00:01:58.372
+Pomysł: jedenaście jednakowych kulek dzielimy czterema przegródkami na pięć części. Liczba kulek przed pierwszą przegródką to a, między pierwszą a drugą to b, i tak dalej.
+
+12
+00:01:58.822 --> 00:02:08.830
+Ten rysunek to rozwiązanie: a równa się dwa, b trzy, c zero, d cztery, e dwa. Każde rozwiązanie to inny układ kulek i przegródek.
+
+13
+00:02:09.280 --> 00:02:23.608
+Cały napis ma piętnaście miejsc: jedenaście kulek plus cztery przegródki. Wybieramy, na których czterech miejscach stoją przegródki: piętnaście po cztery. Ogólnie przy n zmiennych i sumie k to n plus k minus jeden po k.
+
+14
+00:02:24.458 --> 00:02:29.618
+Wariant drugi: wszystkie zmienne mają być dodatnie, czyli co najmniej jeden.
+
+15
+00:02:30.068 --> 00:02:39.116
+Trik: najpierw dajemy każdej zmiennej po jednej kulce. Zużyliśmy pięć kulek, zostaje sześć, które rozdajemy już bez ograniczeń.
+
+16
+00:02:39.566 --> 00:02:47.054
+Sześć kulek, cztery przegródki: dziesięć miejsc, wybieramy cztery. Wychodzi dwieście dziesięć.
+
+17
+00:02:47.904 --> 00:02:52.872
+Wariant trzeci: zmienne nieujemne, ale e ma być mniejsze od siedmiu.
+
+18
+00:02:53.322 --> 00:03:00.978
+Ograniczenie z góry liczymy przez dopełnienie: od wszystkich rozwiązań odejmujemy złe, czyli te, w których e jest co najmniej siedem.
+
+19
+00:03:01.428 --> 00:03:11.796
+Złe rozwiązania liczymy jak przed chwilą: dajemy zmiennej e z góry siedem kulek. Zostają cztery kulki do rozdania na pięć zmiennych: osiem po cztery, czyli siedemdziesiąt.
+
+20
+00:03:12.246 --> 00:03:20.454
+Wszystkich rozwiązań było tysiąc trzysta sześćdziesiąt pięć. Odejmujemy siedemdziesiąt złych i dostajemy tysiąc dwieście dziewięćdziesiąt pięć.
+
+21
+00:03:21.304 --> 00:03:26.080
+Zadanie trzecie: ile jest układów pięciu kart z co najmniej jednym asem?
+
+22
+00:03:26.530 --> 00:03:36.298
+Układ kart w ręce to zbiór: kolejność nie ma znaczenia. Więc liczymy kombinacjami. Wszystkich układów jest pięćdziesiąt dwa po pięć.
+
+23
+00:03:36.748 --> 00:03:44.620
+Słowa co najmniej jeden to sygnał: użyj dopełnienia. Co najmniej jeden as to wszystkie układy minus układy bez asa.
+
+24
+00:03:45.070 --> 00:03:52.822
+Układ bez asa wybieramy tylko spośród czterdziestu ośmiu kart, które nie są asami. Czterdzieści osiem po pięć.
+
+25
+00:03:53.272 --> 00:03:58.648
+Odejmujemy i mamy wynik: osiemset osiemdziesiąt sześć tysięcy sześćset pięćdziesiąt sześć.
+
+26
+00:03:59.498 --> 00:04:08.306
+Uwaga na częsty błąd. Ktoś myśli: wybiorę jednego asa na cztery sposoby, a pozostałe cztery karty dowolnie z pięćdziesięciu jednej.
+
+27
+00:04:08.756 --> 00:04:19.628
+To za dużo. Rękę z dwoma asami policzyliśmy dwa razy: raz z pierwszym asem jako wybranym, raz z drugim. Ręce z trzema asami nawet trzy razy.
+
+28
+00:04:20.478 --> 00:04:29.838
+Zadanie czwarte, z dowodem. Wykaż, że wśród dowolnych n plus jeden liczb całkowitych istnieją dwie, których różnica dzieli się przez n.
+
+29
+00:04:30.288 --> 00:04:38.232
+Użyjemy zasady szufladkowej Dirichleta: jeśli n plus jeden przedmiotów włożymy do n szuflad, to w którejś szufladzie będą co najmniej dwa przedmioty.
+
+30
+00:04:38.682 --> 00:04:52.002
+Kluczowy pomysł: szufladami są reszty z dzielenia przez n. Możliwe reszty to zero, jeden, i tak dalej aż do n minus jeden. Jest ich dokładnie n. Przedmiotami są nasze liczby, jest ich n plus jeden, czyli więcej niż szuflad.
+
+31
+00:04:52.852 --> 00:04:59.812
+Zobaczmy przykład dla n równego cztery i pięciu liczb z ekranu. Pięć liczb, cztery szuflady.
+
+32
+00:05:00.262 --> 00:05:09.238
+Wkładamy każdą liczbę do szuflady jej reszty z dzielenia przez cztery. Dwadzieścia dwa i trzydzieści trafiają do tej samej szuflady: obie dają resztę dwa.
+
+33
+00:05:09.688 --> 00:05:14.968
+I rzeczywiście: trzydzieści minus dwadzieścia dwa to osiem, a osiem dzieli się przez cztery.
+
+34
+00:05:15.818 --> 00:05:28.442
+Teraz ogólnie. Z zasady Dirichleta dwie liczby, nazwijmy je a i b, mają tę samą resztę r. Czyli a równa się q jeden razy n plus r, a b równa się q dwa razy n plus r.
+
+35
+00:05:28.892 --> 00:05:35.756
+Odejmujemy stronami. Reszty r się skracają i zostaje q jeden minus q dwa, razy n.
+
+36
+00:05:36.206 --> 00:05:42.158
+Różnica jest wielokrotnością n, czyli dzieli się przez n. To kończy dowód.
+
+37
+00:05:43.008 --> 00:05:46.200
+Podsumujmy, po czym rozpoznać metodę.
+
+38
+00:05:46.650 --> 00:05:49.938
+Rozpoznaj metodę, reszta to rachunki.
+

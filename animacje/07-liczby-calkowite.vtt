@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.480
+Plan filmu: podzielność, reszta z dzielenia, algorytm Euklidesa i dwa typowe zadania z kolokwium.
+
+2
+00:00:06.930 --> 00:00:14.466
+Zacznijmy od definicji. Mówimy, że b dzieli a, jeżeli a jest równe b razy jakaś liczba całkowita.
+
+3
+00:00:14.916 --> 00:00:23.724
+Intuicja: dwanaście cukierków da się rozdać do paczek po trzy, i nic nie zostaje. Są cztery paczki, więc trzy dzieli dwanaście.
+
+4
+00:00:24.174 --> 00:00:31.806
+A do paczek po pięć? Dwie pełne paczki i zostają dwa cukierki. Pięć nie dzieli dwunastu.
+
+5
+00:00:32.256 --> 00:00:42.864
+Uwaga na zapis. Pionowa kreska to zdanie, prawdziwe albo fałszywe, a nie dzielenie. Trzy dzieli dwanaście to prawda, dwanaście dzieli trzy to fałsz.
+
+6
+00:00:43.714 --> 00:00:50.866
+Gdy dzielenie nie wychodzi równo, zostaje reszta: a równa się q razy b plus r, a reszta jest od zera do b minus jeden.
+
+7
+00:00:51.316 --> 00:01:05.764
+Najlepsza intuicja to zegar. Tarcza ma dwanaście pól, od zera do jedenastu. Idziemy czternaście kroków: pełne okrążenie i jeszcze dwa. Lądujemy na polu dwa, bo czternaście to jeden razy dwanaście plus dwa.
+
+8
+00:01:06.214 --> 00:01:17.638
+Pułapka z liczbami ujemnymi. Dzielimy minus sto jedenaście przez pięć. Zapis minus dwadzieścia dwa razy pięć minus jeden to nie jest dzielenie z resztą, bo reszta wyszła ujemna.
+
+9
+00:01:18.088 --> 00:01:29.320
+Poprawnie bierzemy iloraz o jeden mniejszy: minus dwadzieścia trzy. Wtedy minus sto jedenaście równa się minus dwadzieścia trzy razy pięć plus cztery. Reszta to cztery.
+
+10
+00:01:29.770 --> 00:01:37.906
+Zapamiętaj: reszta zawsze jest nieujemna i mniejsza od dzielnika. A b dzieli a dokładnie wtedy, gdy reszta jest zerem.
+
+11
+00:01:38.756 --> 00:01:47.084
+Największy wspólny dzielnik dwóch liczb to największa liczba, która dzieli obie. Na przykład dla dwunastu i osiemnastu jest to sześć.
+
+12
+00:01:47.534 --> 00:01:56.534
+Dla dużych liczb to za wolne. Pomysł Euklidesa: każdy wspólny dzielnik a i b dzieli też ich różnicę, więc odejmowanie nie zmienia wyniku.
+
+13
+00:01:56.984 --> 00:02:14.936
+Zadanie ze slajdu: znajdź największy wspólny dzielnik liczb 511 i 365. W tabelce c to różnica a minus b. 511 minus 365 to 146. Z liczb 365 i 146 robimy nową parę: większa, mniejsza.
+
+14
+00:02:15.386 --> 00:02:25.874
+365 minus 146 to 219. Teraz c jest większe od b, więc 219 wpisujemy jako nowe a, a b zostaje.
+
+15
+00:02:26.324 --> 00:02:32.972
+219 minus 146 to 73. Nowa para: 146 i 73.
+
+16
+00:02:33.422 --> 00:02:50.030
+146 minus 73 to znowu 73. Gdy c równa się b, kończymy. Największy wspólny dzielnik wynosi 73. Sprawdzenie: 511 to siedem razy 73, a 365 to pięć razy 73.
+
+17
+00:02:50.480 --> 00:03:06.512
+Szybsza wersja: wielokrotne odejmowanie tej samej liczby to reszta z dzielenia. Dla 731 i 204 kolejne reszty to 119, 85, 34, 17 i zero. Wynikiem jest ostatni dzielnik, czyli 17.
+
+18
+00:03:06.962 --> 00:03:12.362
+Najmniejsza wspólna wielokrotność to iloczyn liczb podzielony przez ich największy wspólny dzielnik.
+
+19
+00:03:13.212 --> 00:03:23.556
+Teraz typowe zadanie z kolokwium. Sprawdź, czy równanie 966 iks minus 686 igrek równa się 70 ma rozwiązanie w liczbach całkowitych.
+
+20
+00:03:24.006 --> 00:03:32.550
+Twierdzenie: równanie a iks plus b igrek równa się c ma rozwiązanie całkowite wtedy i tylko wtedy, gdy największy wspólny dzielnik a i b dzieli c.
+
+21
+00:03:33.000 --> 00:03:49.344
+Liczymy największy wspólny dzielnik 966 i 686 algorytmem Euklidesa. Wychodzi 14. 70 to pięć razy 14, więc 14 dzieli 70 i rozwiązanie istnieje. Gdyby polecenie brzmiało tylko sprawdź, to już koniec zadania.
+
+22
+00:03:49.794 --> 00:04:00.282
+Skąd wziąć konkretne iks i igrek? Zapisujemy kroki algorytmu jako dzielenie z resztą i cofamy się od dołu: 14 równa się 126 minus cztery razy 28.
+
+23
+00:04:00.732 --> 00:04:06.396
+Za 28 wstawiamy 280 minus dwa razy 126 i porządkujemy.
+
+24
+00:04:06.846 --> 00:04:12.342
+Za 126 wstawiamy 686 minus dwa razy 280.
+
+25
+00:04:12.792 --> 00:04:24.192
+I wreszcie za 280 wstawiamy 966 minus 686. Dostajemy: 14 równa się minus dwadzieścia dwa razy 966 plus trzydzieści jeden razy 686.
+
+26
+00:04:24.642 --> 00:04:34.746
+Mnożymy wszystko przez pięć, bo 70 to pięć razy 14. 966 razy minus 110, plus 686 razy 155, daje 70.
+
+27
+00:04:35.196 --> 00:04:44.388
+Uwaga na znak. W równaniu jest minus 686 igrek, więc igrek to minus 155, a iks to minus 110.
+
+28
+00:04:44.838 --> 00:04:49.422
+Sprawdzenie: podstawiamy do równania i wychodzi dokładnie 70.
+
+29
+00:04:50.272 --> 00:04:58.384
+Drugie typowe zadanie: zamień liczbę 20 na system dwójkowy. Dzielimy przez dwa z resztą, aż iloraz będzie zerem.
+
+30
+00:04:58.834 --> 00:05:08.170
+Kolejne reszty z góry na dół to: zero, zero, jeden, zero, jeden. Ostatni iloraz to zero, więc koniec.
+
+31
+00:05:08.620 --> 00:05:20.812
+Reszty czytamy od dołu do góry: jeden, zero, jeden, zero, zero. Dwadzieścia zapisujemy w systemie dwójkowym jako jeden, zero, jeden, zero, zero.
+
+32
+00:05:21.262 --> 00:05:39.046
+Tak samo dla innych podstaw. W systemie szesnastkowym cyfry od dziesięciu do piętnastu to litery od A do F. Na przykład 1616 dzielimy przez szesnaście: reszty zero, pięć i sześć. Od dołu: sześć, pięć, zero, szesnastkowo.
+
+33
+00:05:39.896 --> 00:05:47.024
+Podsumowując jednym zdaniem: prawie każde zadanie z tego działu sprowadza się do dzielenia z resztą i tabelki algorytmu Euklidesa.
+

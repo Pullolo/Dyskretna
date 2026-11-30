@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.016
+Rekurencja to sprowadzenie problemu do tego samego problemu, ale dla mniejszych danych.
+
+2
+00:00:05.466 --> 00:00:13.866
+Pomyśl o schodach. Na pierwszy stopień wchodzisz prosto z podłogi. A z każdego stopnia umiesz wejść na następny.
+
+3
+00:00:14.316 --> 00:00:21.012
+Tak działa silnia. Zero silnia równa się jeden. To jest nasz start.
+
+4
+00:00:21.462 --> 00:00:31.734
+A każdą kolejną silnię liczymy z poprzedniej: mnożymy ją przez numer stopnia. Jeden razy dwa to dwa, dwa razy trzy to sześć, i tak dalej, aż do stu dwudziestu.
+
+5
+00:00:32.584 --> 00:00:41.200
+Definicja rekurencyjna ma dwie części: warunki początkowe, czyli wyrazy podane wprost, oraz regułę, która liczy kolejne wyrazy z poprzednich.
+
+6
+00:00:41.650 --> 00:00:47.842
+Dla silni: zero silnia równa się jeden, oraz n silnia równa się n minus jeden silnia razy n.
+
+7
+00:00:48.292 --> 00:01:02.356
+Ciąg Fibonacciego patrzy dwa kroki wstecz. Każdy wyraz to suma dwóch poprzednich, więc na start potrzebne są dwa wyrazy: zero i jeden. Dalej: jeden, dwa, trzy, pięć, osiem.
+
+8
+00:01:03.206 --> 00:01:12.350
+Często trzeba znaleźć wzór jawny. Przykład ze slajdu: x jeden równa się jeden, a x n plus jeden równa się dwa x n plus jeden.
+
+9
+00:01:12.800 --> 00:01:19.664
+Krok pierwszy: liczymy kolejne wyrazy. Jeden, trzy, siedem, piętnaście.
+
+10
+00:01:20.114 --> 00:01:30.554
+Krok drugi: zgadujemy. Każdy wyraz to potęga dwójki minus jeden. Hipoteza: x n równa się dwa do potęgi n, minus jeden.
+
+11
+00:01:31.004 --> 00:01:40.652
+Krok trzeci: dowód indukcyjny. Baza: dla n równego jeden, dwa do pierwszej minus jeden to jeden. Zgadza się.
+
+12
+00:01:41.102 --> 00:01:47.702
+Krok indukcyjny: zakładamy, że x n równa się dwa do n minus jeden, i wstawiamy to do reguły.
+
+13
+00:01:48.152 --> 00:01:58.928
+Dwa razy dwa do n to dwa do n plus jeden. Minus dwa plus jeden daje minus jeden. Wyszedł wzór dla n plus jeden, więc dowód jest zakończony.
+
+14
+00:01:59.778 --> 00:02:07.362
+Zależności rekurencyjne opisujemy trzema cechami. Pierwsza to rząd: o ile kroków najdalej wstecz sięga reguła.
+
+15
+00:02:07.812 --> 00:02:14.244
+Druga cecha: zależność jest liniowa, gdy poprzednie wyrazy są tylko mnożone przez stałe liczby i dodawane.
+
+16
+00:02:14.694 --> 00:02:21.726
+Trzecia cecha: liniowa zależność jest jednorodna, gdy nie ma żadnego dodatku, czyli f od n równa się zero.
+
+17
+00:02:22.576 --> 00:02:26.848
+Ćwiczenie ze slajdu: określ typ dla czterech znanych ciągów.
+
+18
+00:02:27.298 --> 00:02:37.858
+Silnia: x n równa się n razy x n minus jeden. Mnożnik n nie jest stałą, tylko zmienia się z n. Prowadzący nazywa to zależnością nieliniową pierwszego rzędu.
+
+19
+00:02:38.308 --> 00:02:46.516
+Fibonacci: dwa poprzednie wyrazy razy stałe jeden, nic nie dodane. To zależność liniowa jednorodna drugiego rzędu.
+
+20
+00:02:46.966 --> 00:02:56.926
+Ciąg arytmetyczny: poprzedni wyraz plus stała r. Ten dodatek r sprawia, że zależność jest liniowa, ale niejednorodna, pierwszego rzędu.
+
+21
+00:02:57.376 --> 00:03:04.384
+Ciąg geometryczny: poprzedni wyraz razy r. To zależność liniowa jednorodna pierwszego rzędu.
+
+22
+00:03:04.834 --> 00:03:12.298
+Zapamiętaj: metoda równania charakterystycznego działa tylko dla zależności liniowych, jednorodnych, o stałych współczynnikach.
+
+23
+00:03:13.148 --> 00:03:19.412
+Mamy zależność drugiego rzędu: a n równa się p razy a n minus jeden plus q razy a n minus dwa.
+
+24
+00:03:19.862 --> 00:03:27.998
+Najpierw przenosimy wszystko na lewą stronę. Uwaga na znaki: plus p i plus q zmieniają się na minus p i minus q.
+
+25
+00:03:28.448 --> 00:03:39.080
+Teraz zamieniamy: a n na r kwadrat, a n minus jeden na r, a n minus dwa na jedynkę. To jest równanie charakterystyczne, zwykłe równanie kwadratowe.
+
+26
+00:03:39.530 --> 00:03:47.546
+Jeśli wyjdą dwa różne pierwiastki, wzór ma postać: A jeden razy r jeden do potęgi n, plus A dwa razy r dwa do potęgi n.
+
+27
+00:03:47.996 --> 00:03:54.884
+Jeśli wyjdzie pierwiastek podwójny, wzór to: A jeden plus n razy A dwa, razy r do potęgi n.
+
+28
+00:03:55.334 --> 00:03:59.366
+Stałe A jeden i A dwa wyznaczamy z warunków początkowych.
+
+29
+00:04:00.216 --> 00:04:12.312
+Rozwiążmy przykład ze slajdu. a n równa się sześć a n minus jeden minus dziewięć a n minus dwa. Warunki początkowe: a zero równa się jeden, a jeden równa się sześć.
+
+30
+00:04:12.762 --> 00:04:19.218
+Krok pierwszy: przenosimy wszystko na lewą stronę. Znaki przy sześć i dziewięć się zmieniają.
+
+31
+00:04:19.668 --> 00:04:26.772
+Krok drugi: równanie charakterystyczne. r kwadrat minus sześć r plus dziewięć równa się zero.
+
+32
+00:04:27.222 --> 00:04:38.310
+Delta to trzydzieści sześć minus trzydzieści sześć, czyli zero. Równanie to r minus trzy, do kwadratu. Mamy pierwiastek podwójny: r równa się trzy.
+
+33
+00:04:38.760 --> 00:04:46.392
+Pierwiastek podwójny, więc bierzemy drugi wzór: a n równa się A jeden plus n razy A dwa, razy trzy do potęgi n.
+
+34
+00:04:47.242 --> 00:04:58.594
+Teraz stałe. Wstawiamy n równe zero. Trzy do potęgi zero to jeden, więc a zero równa się A jeden. Stąd A jeden równa się jeden.
+
+35
+00:04:59.044 --> 00:05:04.132
+Wstawiamy n równe jeden: sześć równa się trzy A jeden plus trzy A dwa.
+
+36
+00:05:04.582 --> 00:05:12.142
+Wiemy, że A jeden to jeden. Zatem sześć równa się trzy plus trzy A dwa, czyli A dwa równa się jeden.
+
+37
+00:05:12.592 --> 00:05:19.864
+Wstawiamy stałe do wzoru. Wynik: a n równa się n plus jeden, razy trzy do potęgi n.
+
+38
+00:05:20.714 --> 00:05:29.618
+Zawsze sprawdź wynik na kolejnym wyrazie. Policzmy a dwa z rekurencji: sześć razy sześć minus dziewięć razy jeden, czyli dwadzieścia siedem.
+
+39
+00:05:30.068 --> 00:05:35.900
+A ze wzoru: trzy razy dziewięć, też dwadzieścia siedem. Zgadza się!
+
+40
+00:05:36.350 --> 00:05:43.310
+Kolejne wyrazy też się zgadzają: jeden, sześć, dwadzieścia siedem, sto osiem, czterysta pięć.
+
+41
+00:05:44.160 --> 00:05:51.216
+Na koniec przepis na równanie charakterystyczne w pięciu krokach. Zatrzymaj film i przeczytaj go spokojnie.
+
+42
+00:05:51.666 --> 00:05:58.050
+Jednym zdaniem: rekurencja to start plus reguła, a równanie charakterystyczne zamienia regułę we wzór jawny.
+
