@@ -157,7 +157,9 @@ section.chapter{overflow-wrap:break-word}
 pre{max-width:100%}
 /* ---- paski przewijania ---- */
 :root{--sb-thumb:color-mix(in srgb, var(--muted) 38%, transparent); --sb-thumb-hover:color-mix(in srgb, var(--muted) 65%, transparent)}
-html, nav.toc, .tablewrap, .mathblock, pre{scrollbar-width:thin; scrollbar-color:var(--sb-thumb) transparent}
+@supports not selector(::-webkit-scrollbar){
+  html, nav.toc, .tablewrap, .mathblock, pre{scrollbar-width:thin; scrollbar-color:var(--sb-thumb) transparent}
+}
 nav.toc{scrollbar-gutter:stable}
 ::-webkit-scrollbar{width:10px; height:10px}
 ::-webkit-scrollbar-track{background:transparent}
